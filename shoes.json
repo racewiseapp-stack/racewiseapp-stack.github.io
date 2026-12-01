@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-16",
+  "updated": "2026-12-01",
   "note": "Running shoes for the app's shoe picker: the current models and those from about the last three years (Howard, 15/11: runners keep older pairs). Checked and updated every two weeks; anything not here can be typed in.",
   "shoes": [
     {
@@ -61,6 +61,10 @@
     },
     {
       "brand": "Nike",
+      "model": "ACG Zegama"
+    },
+    {
+      "brand": "Nike",
       "model": "Pegasus 41"
     },
     {
@@ -78,10 +82,6 @@
     {
       "brand": "Nike",
       "model": "Pegasus Trail 5"
-    },
-    {
-      "brand": "Nike",
-      "model": "Ultrafly"
     },
     {
       "brand": "adidas",
@@ -137,15 +137,15 @@
     },
     {
       "brand": "adidas",
+      "model": "Terrex Agravic Speed Ultra 2"
+    },
+    {
+      "brand": "adidas",
       "model": "Adizero Adios Pro 4"
     },
     {
       "brand": "adidas",
       "model": "Adizero Adios Pro Evo 2"
-    },
-    {
-      "brand": "adidas",
-      "model": "Adizero Adios Pro Evo 1"
     },
     {
       "brand": "adidas",
@@ -173,7 +173,7 @@
     },
     {
       "brand": "ASICS",
-      "model": "Gel-Nimbus 28"
+      "model": "Gel-Nimbus 29"
     },
     {
       "brand": "ASICS",
@@ -229,6 +229,10 @@
     },
     {
       "brand": "ASICS",
+      "model": "Metafuji Trail 2"
+    },
+    {
+      "brand": "ASICS",
       "model": "Gel-Kayano 32"
     },
     {
@@ -237,7 +241,7 @@
     },
     {
       "brand": "ASICS",
-      "model": "Gel-Kayano 30"
+      "model": "Gel-Nimbus 28"
     },
     {
       "brand": "ASICS",
@@ -373,6 +377,22 @@
     },
     {
       "brand": "HOKA",
+      "model": "Stinson 8"
+    },
+    {
+      "brand": "HOKA",
+      "model": "Zinal 3"
+    },
+    {
+      "brand": "HOKA",
+      "model": "Torrent 5"
+    },
+    {
+      "brand": "HOKA",
+      "model": "Rocket X Trail"
+    },
+    {
+      "brand": "HOKA",
       "model": "Clifton 10"
     },
     {
@@ -425,6 +445,10 @@
     },
     {
       "brand": "Brooks",
+      "model": "Glycerin Max 3"
+    },
+    {
+      "brand": "Brooks",
       "model": "Glycerin GTS 23"
     },
     {
@@ -461,6 +485,14 @@
     },
     {
       "brand": "Brooks",
+      "model": "Cascadia Elite"
+    },
+    {
+      "brand": "Brooks",
+      "model": "Ghost Trail 2"
+    },
+    {
+      "brand": "Brooks",
       "model": "Caldera 8"
     },
     {
@@ -490,6 +522,14 @@
     {
       "brand": "Brooks",
       "model": "Glycerin 21"
+    },
+    {
+      "brand": "Brooks",
+      "model": "Glycerin Max 2"
+    },
+    {
+      "brand": "Brooks",
+      "model": "Glycerin Max"
     },
     {
       "brand": "Brooks",
@@ -538,6 +578,10 @@
     {
       "brand": "Brooks",
       "model": "Cascadia 18"
+    },
+    {
+      "brand": "Brooks",
+      "model": "Ghost Trail"
     },
     {
       "brand": "Brooks",
@@ -629,10 +673,6 @@
     },
     {
       "brand": "Saucony",
-      "model": "Triumph 21"
-    },
-    {
-      "brand": "Saucony",
       "model": "Guide 18"
     },
     {
@@ -709,7 +749,15 @@
     },
     {
       "brand": "New Balance",
-      "model": "1080 v14"
+      "model": "FuelCell SuperComp Trail v2"
+    },
+    {
+      "brand": "New Balance",
+      "model": "FuelCell Rebel Trail"
+    },
+    {
+      "brand": "New Balance",
+      "model": "Fresh Foam X 1080 v14"
     },
     {
       "brand": "New Balance",
@@ -717,11 +765,11 @@
     },
     {
       "brand": "New Balance",
-      "model": "SuperComp Elite v5"
+      "model": "FuelCell SuperComp Elite v5"
     },
     {
       "brand": "New Balance",
-      "model": "SuperComp Elite v4"
+      "model": "FuelCell SuperComp Elite v4"
     },
     {
       "brand": "New Balance",
@@ -766,6 +814,10 @@
     {
       "brand": "On",
       "model": "Cloudboom Strike 2"
+    },
+    {
+      "brand": "On",
+      "model": "Cloudboom Max"
     },
     {
       "brand": "On",
@@ -964,10 +1016,6 @@
       "model": "Wave Sky 8"
     },
     {
-      "brand": "Mizuno",
-      "model": "Wave Sky 7"
-    },
-    {
       "brand": "Altra",
       "model": "Torin 9"
     },
@@ -998,6 +1046,14 @@
     {
       "brand": "Altra",
       "model": "Vanish Carbon 3"
+    },
+    {
+      "brand": "Altra",
+      "model": "Vanish Tempo 2"
+    },
+    {
+      "brand": "Altra",
+      "model": "Vanish Pulse"
     },
     {
       "brand": "Altra",
@@ -1045,6 +1101,10 @@
     },
     {
       "brand": "Salomon",
+      "model": "S/LAB Ultra Glide 2"
+    },
+    {
+      "brand": "Salomon",
       "model": "Genesis 2"
     },
     {
@@ -1065,15 +1125,11 @@
     },
     {
       "brand": "Salomon",
-      "model": "Ultra Glide 2"
-    },
-    {
-      "brand": "Salomon",
       "model": "Genesis"
     },
     {
       "brand": "Li-Ning",
-      "model": "Feidian 6 Elite"
+      "model": "Feidian 7 Elite"
     },
     {
       "brand": "Li-Ning",
@@ -1089,6 +1145,10 @@
     },
     {
       "brand": "Li-Ning",
+      "model": "Feidian 6 Elite"
+    },
+    {
+      "brand": "Li-Ning",
       "model": "Feidian 5 Elite"
     },
     {
@@ -1101,6 +1161,14 @@
     },
     {
       "brand": "ANTA",
+      "model": "C202 8"
+    },
+    {
+      "brand": "ANTA",
+      "model": "C10 Pro 2"
+    },
+    {
+      "brand": "ANTA",
       "model": "C202 7"
     },
     {
@@ -1110,10 +1178,6 @@
     {
       "brand": "ANTA",
       "model": "C202 6 Pro"
-    },
-    {
-      "brand": "ANTA",
-      "model": "C10 Pro 2"
     },
     {
       "brand": "ANTA",
@@ -1149,11 +1213,11 @@
     },
     {
       "brand": "Xtep",
-      "model": "160X 5.0 Pro"
+      "model": "260X 2.0"
     },
     {
       "brand": "Xtep",
-      "model": "260X 2.0"
+      "model": "260X"
     },
     {
       "brand": "Xtep",
@@ -1201,6 +1265,10 @@
     },
     {
       "brand": "Under Armour",
+      "model": "Infinite Pro 2"
+    },
+    {
+      "brand": "Under Armour",
       "model": "Infinite Elite"
     },
     {
@@ -1221,11 +1289,19 @@
     },
     {
       "brand": "Karhu",
-      "model": "Fusion 4.0"
+      "model": "Fusion 5.0"
     },
     {
       "brand": "Karhu",
       "model": "Synchron 2.5"
+    },
+    {
+      "brand": "Karhu",
+      "model": "Ikoni Trail 1.0"
+    },
+    {
+      "brand": "Karhu",
+      "model": "Fusion 4.0"
     },
     {
       "brand": "Diadora",
@@ -1242,6 +1318,14 @@
     {
       "brand": "Diadora",
       "model": "Cellula 2"
+    },
+    {
+      "brand": "Diadora",
+      "model": "Nucleo 3"
+    },
+    {
+      "brand": "Diadora",
+      "model": "Mythos Blushield Vigore V"
     },
     {
       "brand": "Inov8",
