@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-25",
+  "updated": "2026-12-01",
   "events": [
     {
       "name": "Sydney Marathon",
@@ -42,6 +42,7 @@
         21.0975
       ],
       "months": [
+        3,
         4
       ],
       "url": "https://www.generali-berliner-halbmarathon.de/en/",
@@ -137,7 +138,7 @@
         10
       ],
       "url": "https://www.valenciaciudaddelrunning.com/en/half/",
-      "nextDate": null
+      "nextDate": "2027-10-24"
     },
     {
       "name": "Barcelona Marathon",
@@ -257,6 +258,7 @@
         21.0975
       ],
       "months": [
+        3,
         4
       ],
       "url": "https://www.runczech.com/en/events?selected_year=2027",
@@ -317,7 +319,8 @@
       "country": "Portugal",
       "sport": "run",
       "distancesKm": [
-        42.195
+        42.195,
+        21.0975
       ],
       "months": [
         10
@@ -382,7 +385,8 @@
         42.195
       ],
       "months": [
-        1
+        1,
+        2
       ],
       "url": "https://www.dubaimarathon.org/",
       "nextDate": "2027-01-17"
@@ -520,7 +524,7 @@
         11
       ],
       "url": "https://amazingthailandmarathon.com/",
-      "nextDate": "2026-11-29"
+      "nextDate": null
     },
     {
       "name": "Mumbai Marathon",
@@ -632,7 +636,7 @@
         8
       ],
       "url": "https://maraton.cdmx.gob.mx/",
-      "nextDate": null
+      "nextDate": "2027-08-29"
     },
     {
       "name": "Rottnest Channel Swim",
@@ -718,7 +722,8 @@
       "country": "South Africa",
       "sport": "bike",
       "distancesKm": [
-        109
+        109,
+        42
       ],
       "months": [
         3
@@ -1092,7 +1097,7 @@
       "months": [
         10
       ],
-      "url": "https://www.activeleisureevents.co.uk/marathon",
+      "url": "https://www.runthrough.co.uk/event/chester-marathon-october-2027",
       "nextDate": "2027-10-10"
     },
     {
@@ -1197,13 +1202,14 @@
       "sport": "run",
       "distancesKm": [
         21.0975,
-        10
+        10,
+        5
       ],
       "months": [
         11
       ],
       "url": "https://www.silverstone.co.uk/events/run-fest",
-      "nextDate": "2026-11-22"
+      "nextDate": "2027-11-21"
     },
     {
       "name": "Oxford Half",
@@ -1440,7 +1446,7 @@
         11
       ],
       "url": "https://www.nyrr.org/tcsnycmarathon",
-      "nextDate": null
+      "nextDate": "2027-11-07"
     },
     {
       "name": "Bank of America Chicago Marathon",
@@ -1486,7 +1492,7 @@
         10
       ],
       "url": "https://www.marinemarathon.com/",
-      "nextDate": null
+      "nextDate": "2027-10-31"
     },
     {
       "name": "Honolulu Marathon",
@@ -1537,7 +1543,7 @@
         11
       ],
       "url": "https://www.philadelphiamarathon.com/",
-      "nextDate": "2026-11-22"
+      "nextDate": null
     },
     {
       "name": "Chevron Houston Marathon",
@@ -1692,7 +1698,7 @@
         5
       ],
       "url": "https://events.nyrr.org/rbc-brooklyn-half",
-      "nextDate": null
+      "nextDate": "2027-05-15"
     },
     {
       "name": "B.A.A. Half Marathon",
@@ -2092,7 +2098,7 @@
         10
       ],
       "url": "https://www.hocr.org/",
-      "nextDate": null
+      "nextDate": "2027-10-22"
     },
     {
       "name": "Head of the Schuylkill Regatta",
@@ -2107,7 +2113,7 @@
         10
       ],
       "url": "https://www.hosr.org/",
-      "nextDate": null
+      "nextDate": "2027-10-30"
     },
     {
       "name": "Tokyo Marathon",
@@ -2385,7 +2391,7 @@
         5
       ],
       "url": "https://www.sendaihalf.com/",
-      "nextDate": null
+      "nextDate": "2027-05-09"
     },
     {
       "name": "Biwako Marathon",
@@ -2599,7 +2605,7 @@
       "months": [
         10
       ],
-      "url": "https://www.china-airlines.com/",
+      "url": "https://irunner.biji.co/CIMarathon2026",
       "nextDate": null
     },
     {
@@ -2762,7 +2768,7 @@
         11
       ],
       "url": "https://www.fourshead.org/",
-      "nextDate": "2026-11-21"
+      "nextDate": "2027-11-07"
     },
     {
       "name": "Pairs Head",
@@ -2898,7 +2904,7 @@
         11
       ],
       "url": "https://www.headofthelake.org/",
-      "nextDate": null
+      "nextDate": "2027-11-07"
     },
     {
       "name": "Head of the Ohio",
@@ -3034,7 +3040,7 @@
         11
       ],
       "url": "https://headoftheyarra.com/",
-      "nextDate": "2026-11-28"
+      "nextDate": null
     },
     {
       "name": "World Rowing Masters Regatta",
@@ -3360,7 +3366,7 @@
         11
       ],
       "url": "https://www.cyclechallenge.com/",
-      "nextDate": "2026-11-28"
+      "nextDate": "2027-11-27"
     },
     {
       "name": "United Energy Around the Bay",
@@ -3647,11 +3653,11 @@
       "sport": "bike",
       "distancesKm": [
         162.5,
+        141.6,
         123.9,
         103.0,
         51.5,
-        25.7,
-        12.9
+        25.7
       ],
       "months": [
         2
@@ -3674,7 +3680,7 @@
         11
       ],
       "url": "https://eltourdetucson.org/",
-      "nextDate": "2026-11-21"
+      "nextDate": null
     },
     {
       "name": "Mt. Washington Auto Road Bicycle Hillclimb",
@@ -4306,8 +4312,8 @@
         11,
         12
       ],
-      "url": "https://www.runthrough.co.uk/event/regents-park-5k-10k-november-2026",
-      "nextDate": "2026-11-28"
+      "url": "https://www.runthrough.co.uk/event/regents-park-5k-10k-december-2026",
+      "nextDate": "2026-12-19"
     },
     {
       "name": "RunThrough Chase the Moon / Chase the Sun Queen Elizabeth Olympic Park 5k & 10k",
@@ -4346,8 +4352,8 @@
         9,
         11
       ],
-      "url": "https://www.runthrough.co.uk/event/greenwich-park-5k-10k-juniors-november-2026",
-      "nextDate": null
+      "url": "https://www.runthrough.co.uk/event/greenwich-park-5k-10k-juniors-june-2027",
+      "nextDate": "2027-06-19"
     },
     {
       "name": "RunThrough Victoria Park Half Marathon, 10k & 5k",
@@ -4397,8 +4403,8 @@
         11,
         12
       ],
-      "url": "https://www.runthrough.co.uk/event/battersea-park-half-marathon-21st-november-2026",
-      "nextDate": "2026-11-21"
+      "url": "https://www.runthrough.co.uk/event/battersea-park-half-marathon-december-2026",
+      "nextDate": "2026-12-05"
     },
     {
       "name": "RunThrough Fulham 10k",
@@ -4433,8 +4439,8 @@
         9,
         11
       ],
-      "url": "https://www.runthrough.co.uk/event/queen-elizabeth-olympic-park-5k-10k-november-2026",
-      "nextDate": "2026-11-21"
+      "url": "https://www.runthrough.co.uk/event/queen-elizabeth-olympic-park-5k-10k-january-2027",
+      "nextDate": "2027-01-16"
     },
     {
       "name": "RunThrough Wimbledon Common Half Marathon & 10k",
@@ -4452,8 +4458,8 @@
         9,
         11
       ],
-      "url": "https://www.runthrough.co.uk/event/wimbledon-common-half-marathon-10k-november-2026",
-      "nextDate": "2026-11-22"
+      "url": "https://www.runthrough.co.uk/event/wimbledon-common-10k-half-marathon-april-2027",
+      "nextDate": "2027-04-04"
     },
     {
       "name": "RunThrough Chase the Moon / Chase the Sun Battersea Park 5k & 10k",
@@ -4479,8 +4485,8 @@
         11,
         12
       ],
-      "url": "https://www.runthrough.co.uk/event/chase-the-moon-battersea-park-5k-10k-november-2026",
-      "nextDate": "2026-11-25"
+      "url": "https://www.runthrough.co.uk/event/chase-the-moon-battersea-park-5k-10k-december-2026",
+      "nextDate": "2026-12-16"
     },
     {
       "name": "RunThrough Finsbury Park 5k, 10k & Half Marathon",
@@ -4499,8 +4505,8 @@
         6,
         11
       ],
-      "url": "https://www.runthrough.co.uk/event/finsbury-park-5k-10k-half-marathon-junior-run-november-2026",
-      "nextDate": "2026-11-29"
+      "url": "https://www.runthrough.co.uk/event/finsbury-park-5k-10k-half-marathon-junior-run-january-2027",
+      "nextDate": "2027-01-24"
     },
     {
       "name": "RunThrough Crystal Palace Park 5k, 10k & Half Marathon",
@@ -4519,8 +4525,8 @@
         11,
         12
       ],
-      "url": "https://www.runthrough.co.uk/event/crystal-palace-5k-10k-half-marathon-juniors-december-2026",
-      "nextDate": "2026-11-29"
+      "url": "https://www.runthrough.co.uk/event/crystal-palace-5k-10k-half-marathon-juniors-january-2027",
+      "nextDate": "2027-01-31"
     },
     {
       "name": "RunThrough London Running Festival (Queen Elizabeth Olympic Park)",
@@ -4550,10 +4556,11 @@
         5
       ],
       "months": [
+        6,
         12
       ],
-      "url": "https://www.runthrough.co.uk/event/barnet-fc-5k-10k-december-2026",
-      "nextDate": "2026-12-13"
+      "url": "https://www.runthrough.co.uk/event/barnet-fc-5k-10k-june-2027",
+      "nextDate": "2027-06-06"
     },
     {
       "name": "RunThrough Lee Valley VeloPark 5k, 10k, 10 Mile & Half Marathon",
@@ -4816,7 +4823,7 @@
         12
       ],
       "url": "https://onerace.events/events/london-10k-regents-park-december",
-      "nextDate": "2026-12-13"
+      "nextDate": "2026-12-06"
     },
     {
       "name": "The One In The Park Victoria (Victoria Park)",
@@ -4836,7 +4843,7 @@
         11
       ],
       "url": "https://onerace.events/events/victoria-park-half-marathon-10-mile-10k-november-2026",
-      "nextDate": null
+      "nextDate": "2027-01-17"
     },
     {
       "name": "The One In The Park Greenwich (Greenwich Park 10K & 5K)",
@@ -4885,7 +4892,7 @@
         11
       ],
       "url": "https://onerace.events/events/london-trail-richmond-park-half-marathon-10k-november-2026",
-      "nextDate": "2026-11-29"
+      "nextDate": null
     },
     {
       "name": "The One In The Park Hyde (Hyde Park 10K & 5K)",
@@ -4936,7 +4943,7 @@
         11
       ],
       "url": "https://www.runuk.co.uk/e/kingston-10k-4051",
-      "nextDate": "2026-11-22"
+      "nextDate": null
     },
     {
       "name": "RunUK Victoria Park 5K, 10K & Half Marathon",
@@ -4954,7 +4961,7 @@
         11
       ],
       "url": "https://www.runuk.co.uk/e/run-victoria-park-10k-autumn-15633",
-      "nextDate": "2026-11-29"
+      "nextDate": null
     },
     {
       "name": "RunUK Richmond Half Marathon (Old Deer Park)",
@@ -5027,7 +5034,7 @@
         12
       ],
       "url": "https://www.serpentine.org.uk/lfotm5k/",
-      "nextDate": "2026-11-27"
+      "nextDate": null
     },
     {
       "name": "Battersea Winter Run Festival",
@@ -5318,7 +5325,7 @@
         11
       ],
       "url": "https://www.mo-running.com/london-richmond-riverside",
-      "nextDate": "2026-11-29"
+      "nextDate": null
     },
     {
       "name": "Cabbage Patch 10",
@@ -5366,7 +5373,7 @@
         11
       ],
       "url": "https://www.redrun.org.uk/",
-      "nextDate": "2026-11-21"
+      "nextDate": null
     },
     {
       "name": "Friday Night Under The Lights 5K (Battersea Park)",
@@ -5384,7 +5391,7 @@
         12
       ],
       "url": "https://runabc.co.uk/friday-night-under-the-lights-5k-november",
-      "nextDate": "2026-11-27"
+      "nextDate": null
     },
     {
       "name": "The Maypole Project Chislehurst Half Marathon & 10k",
@@ -5461,7 +5468,7 @@
         11
       ],
       "url": "https://dashboard.race-nation.co.uk/register/ealing-half-marathon/west-london-10k-november-2026",
-      "nextDate": "2026-11-28"
+      "nextDate": null
     },
     {
       "name": "Ranelagh 10K (Richmond)",
@@ -6088,6 +6095,8 @@
       "sport": "run",
       "distancesKm": [
         30,
+        16,
+        10,
         5
       ],
       "months": [
@@ -6272,14 +6281,13 @@
       "distancesKm": [
         42.195,
         21.0975,
-        10,
         4
       ],
       "months": [
-        10
+        8
       ],
       "url": "https://www.perthrunningfestival.com.au/",
-      "nextDate": null
+      "nextDate": "2027-08-01"
     },
     {
       "name": "Townsville Running Festival",
@@ -6382,7 +6390,7 @@
         11
       ],
       "url": "https://www.pointtopinnacle.com.au/",
-      "nextDate": null
+      "nextDate": "2027-11-21"
     },
     {
       "name": "HBF Run for a Reason",
@@ -6596,11 +6604,10 @@
         0.8
       ],
       "months": [
-        4,
-        11
+        4
       ],
       "url": "https://www.coogeeoceanevents.com.au/",
-      "nextDate": "2026-11-29"
+      "nextDate": "2027-04-04"
     },
     {
       "name": "Noosa Summer Swim Festival",
@@ -6689,7 +6696,7 @@
         2
       ],
       "url": "https://busseltonjettyswim.org.au/",
-      "nextDate": "2027-02-14"
+      "nextDate": "2027-02-13"
     },
     {
       "name": "Peaks Challenge Falls Creek",
@@ -6816,7 +6823,7 @@
         5
       ],
       "url": "https://rowingaustralia.com.au/australian-masters-championships",
-      "nextDate": null
+      "nextDate": "2027-05-19"
     },
     {
       "name": "7 Bridges Walk",
@@ -6865,7 +6872,7 @@
         7
       ],
       "url": "https://www.coastrek.com.au/",
-      "nextDate": null
+      "nextDate": "2027-07-23"
     },
     {
       "name": "Kokoda Challenge Gold Coast",
@@ -6882,7 +6889,7 @@
         7
       ],
       "url": "https://www.kokodachallenge.com/",
-      "nextDate": null
+      "nextDate": "2027-07-17"
     },
     {
       "name": "Kokoda Challenge Brisbane",
@@ -6899,7 +6906,7 @@
         6
       ],
       "url": "https://www.kokodachallenge.com/brisbane",
-      "nextDate": null
+      "nextDate": "2027-06-12"
     },
     {
       "name": "Servus Edmonton Marathon",
@@ -7176,7 +7183,7 @@
         2,
         3
       ],
-      "url": "https://www.chillyhalfmarathon.com/",
+      "url": "https://raceroster.com/events/2027/113147/2027-chilly-half-marathon",
       "nextDate": "2027-02-28"
     },
     {
@@ -7281,8 +7288,8 @@
       "months": [
         4
       ],
-      "url": "https://couronsmtl.com/en/",
-      "nextDate": null
+      "url": "https://couronsmtl.com/en/21k/home/",
+      "nextDate": "2027-04-18"
     },
     {
       "name": "Beneva Spring Run-Off",
@@ -7534,7 +7541,7 @@
       "nextDate": "2027-09-12"
     },
     {
-      "name": "Princess Margaret Ride to Conquer Cancer",
+      "name": "The Princess Margaret Cancer Foundation Ride",
       "nameZh": null,
       "city": "Toronto",
       "country": "Canada",
@@ -7548,17 +7555,24 @@
       "months": [
         6
       ],
-      "url": "https://www.ridetoconquercancer.ca/",
+      "url": "https://pmcfride.ca/",
       "nextDate": "2027-06-12"
     },
     {
-      "name": "Tour de Victoria",
+      "name": "Ryder Hesjedal's Tour de Victoria",
       "nameZh": null,
       "city": "Victoria",
       "country": "Canada",
       "sport": "bike",
       "distancesKm": [
-        160
+        160,
+        140,
+        100,
+        80,
+        60,
+        45,
+        30,
+        15
       ],
       "months": [
         8
@@ -7589,7 +7603,7 @@
       "country": "Canada",
       "sport": "row",
       "distancesKm": [
-        5
+        4.7
       ],
       "months": [
         10
@@ -7755,7 +7769,7 @@
         11
       ],
       "url": "https://www.hongkongdisneyland.com/events/magic-run-fest/",
-      "nextDate": "2026-11-28"
+      "nextDate": null
     },
     {
       "name": "Henderson x Pok Oi Central Charity Run",
@@ -7978,7 +7992,7 @@
         11
       ],
       "url": "https://www.oxfamtrailwalker.org.hk/en/",
-      "nextDate": "2026-11-20"
+      "nextDate": null
     },
     {
       "name": "Green Power Hike",
@@ -8013,7 +8027,7 @@
         11
       ],
       "url": "https://incheonmarathon.or.kr/",
-      "nextDate": "2026-11-22"
+      "nextDate": null
     },
     {
       "name": "Gunsan Saemangeum Marathon",
@@ -8095,11 +8109,10 @@
         5
       ],
       "months": [
-        2,
         11
       ],
       "url": "http://haenammarathon.co.kr/",
-      "nextDate": "2027-02-14"
+      "nextDate": null
     },
     {
       "name": "Incheon International Half Marathon",
@@ -8521,7 +8534,7 @@
         11
       ],
       "url": "https://www.walking.or.kr/02_08/",
-      "nextDate": "2026-11-28"
+      "nextDate": null
     },
     {
       "name": "Ara Waterway Night Walk 66km",
@@ -8643,7 +8656,7 @@
         11
       ],
       "url": "https://www.nanshanrun.com/",
-      "nextDate": "2026-11-22"
+      "nextDate": null
     },
     {
       "name": "Taiwan National Park Marathon – Yangmingshan",
@@ -8898,7 +8911,7 @@
         11
       ],
       "url": "https://www.ctrun.com.tw/Activity?EventMain_ID=318",
-      "nextDate": "2026-11-22"
+      "nextDate": null
     },
     {
       "name": "Jiaoxi Hot Spring Marathon",
@@ -9077,7 +9090,7 @@
         11
       ],
       "url": "https://theme.sunmoonlake.gov.tw/comebikeday/Articles.aspx?a=314&l=1",
-      "nextDate": "2026-11-21"
+      "nextDate": null
     },
     {
       "name": "Lunzhuan Taiwan 100K Cycling Challenge – Changhua",
@@ -9093,7 +9106,7 @@
         11
       ],
       "url": "https://www.ctrun.com.tw/",
-      "nextDate": "2026-11-22"
+      "nextDate": null
     },
     {
       "name": "Round the Bays Auckland",
@@ -9241,7 +9254,7 @@
         11
       ],
       "url": "https://omaha.werun.nz/",
-      "nextDate": "2026-11-29"
+      "nextDate": null
     },
     {
       "name": "Taupō Marathon",
@@ -9328,7 +9341,7 @@
         11
       ],
       "url": "https://sportnorthlandevents.co.nz/",
-      "nextDate": "2026-11-21"
+      "nextDate": null
     },
     {
       "name": "Buller Gorge Marathon",
@@ -9602,7 +9615,7 @@
         11
       ],
       "url": "https://www.runforhopesg.com/",
-      "nextDate": "2026-11-29"
+      "nextDate": null
     },
     {
       "name": "Singtel-Singapore Cancer Society Race Against Cancer",
@@ -9681,7 +9694,7 @@
       "months": [
         10
       ],
-      "url": "https://www.hometeamns.sg/",
+      "url": "https://www.hometeamns.sg/realrun/",
       "nextDate": null
     },
     {
@@ -9713,7 +9726,7 @@
       "months": [
         6
       ],
-      "url": "https://www.activesgcircle.gov.sg/things-to-do/events/great-green-run-2026-504213",
+      "url": "https://www.greatgreenrun.com/",
       "nextDate": null
     },
     {
@@ -10068,7 +10081,8 @@
       "sport": "hike",
       "distancesKm": [
         42.0,
-        20.8
+        20.8,
+        10
       ],
       "months": [
         6
@@ -10164,7 +10178,8 @@
       "sport": "hike",
       "distancesKm": [
         42.195,
-        21.0975
+        21.0975,
+        10
       ],
       "months": [
         7
@@ -10361,8 +10376,6 @@
       "country": "Japan",
       "sport": "walk",
       "distancesKm": [
-        40,
-        30,
         20,
         10,
         5
@@ -10371,7 +10384,7 @@
         3
       ],
       "url": "https://www.9i-3daymarch.com/",
-      "nextDate": null
+      "nextDate": "2027-03-06"
     },
     {
       "name": "Setouchi Kurashiki Two Day March (瀬戸内倉敷ツーデーマーチ)",
@@ -10460,8 +10473,8 @@
       "months": [
         4
       ],
-      "url": "https://jwalking.jp/zenkoku/kurume2026/",
-      "nextDate": null
+      "url": "https://jwalking.jp/zenkoku/kurume2027/",
+      "nextDate": "2027-04-17"
     },
     {
       "name": "Wakasa Mikata-goko Two Day March (若狭・三方五湖ツーデーマーチ)",
@@ -10568,7 +10581,7 @@
         11
       ],
       "url": "https://jwalking.jp/zenkoku/tbtm2026/",
-      "nextDate": "2026-11-28"
+      "nextDate": null
     },
     {
       "name": "Oslo Marathon (Oslo Maraton)",
@@ -10817,8 +10830,8 @@
       "months": [
         5
       ],
-      "url": "https://www.harmonygenevemarathon.com/",
-      "nextDate": null
+      "url": "https://www.generaligenevemarathon.com/",
+      "nextDate": "2027-05-09"
     },
     {
       "name": "Grand Prix von Bern",
@@ -10864,7 +10877,7 @@
         12
       ],
       "url": "https://escalade.ch/",
-      "nextDate": null
+      "nextDate": "2026-12-06"
     },
     {
       "name": "Murtenlauf (Course Morat-Fribourg)",
@@ -10947,7 +10960,7 @@
         5
       ],
       "url": "https://durbanmarathon.co.za/",
-      "nextDate": null
+      "nextDate": "2027-05-02"
     },
     {
       "name": "Om Die Dam Ultra Marathon",
@@ -11027,7 +11040,7 @@
         11
       ],
       "url": "https://www.ridejoburg.co.za/",
-      "nextDate": "2026-11-22"
+      "nextDate": null
     },
     {
       "name": "Amashova National Classic",
@@ -11128,7 +11141,7 @@
         11
       ],
       "url": "https://www.dubairun.com/",
-      "nextDate": "2026-11-22"
+      "nextDate": null
     },
     {
       "name": "Dubai Creek Striders Half Marathon & 10K",
@@ -11161,7 +11174,7 @@
         1
       ],
       "url": "https://www.adsc.ae/events/cyber-run-ride/",
-      "nextDate": "2027-01-31"
+      "nextDate": null
     },
     {
       "name": "ADNOC Al Ain Half Marathon",
@@ -11220,13 +11233,13 @@
       "country": "United Arab Emirates",
       "sport": "bike",
       "distancesKm": [
-        154
+        150
       ],
       "months": [
         12
       ],
       "url": "https://www.adsc.ae/events/bike-abu-dhabi-gran-fondo-1/",
-      "nextDate": "2026-12-20"
+      "nextDate": null
     },
     {
       "name": "Dubai Ride (Dubai Fitness Challenge)",
@@ -11428,7 +11441,7 @@
       "distancesKm": [
         21.0975,
         10,
-        4
+        3.5
       ],
       "months": [
         3
@@ -11450,7 +11463,7 @@
         11
       ],
       "url": "https://www.runrocknroll.com/events/quito",
-      "nextDate": "2026-11-22"
+      "nextDate": null
     },
     {
       "name": "Rock 'n' Roll Manila",
@@ -11468,7 +11481,7 @@
         11
       ],
       "url": "https://www.runrocknroll.com/events/manila",
-      "nextDate": "2026-11-29"
+      "nextDate": null
     },
     {
       "name": "Rock 'n' Roll Mexico City",
@@ -11477,8 +11490,7 @@
       "country": "Mexico",
       "sport": "run",
       "distancesKm": [
-        21.0975,
-        10
+        21.0975
       ],
       "months": [
         12
@@ -11810,11 +11822,10 @@
         5
       ],
       "months": [
-        1,
         2
       ],
       "url": "https://www.vadodaramarathon.com/",
-      "nextDate": null
+      "nextDate": "2027-02-07"
     },
     {
       "name": "Adani Ahmedabad Marathon",
@@ -11882,7 +11893,7 @@
         5
       ],
       "url": "https://www.borneomarathon.com",
-      "nextDate": null
+      "nextDate": "2027-05-09"
     },
     {
       "name": "Twincity Marathon",
@@ -11993,7 +12004,7 @@
         11
       ],
       "url": "https://www.elopuramarathon.com",
-      "nextDate": "2026-11-22"
+      "nextDate": null
     },
     {
       "name": "Kota Bharu Half Marathon",
@@ -12106,8 +12117,8 @@
       "months": [
         1
       ],
-      "url": "https://cebumarathon.com",
-      "nextDate": null
+      "url": "https://cebumarathon.com.ph/",
+      "nextDate": "2027-01-10"
     },
     {
       "name": "Singlife Cebu International Marathon",
@@ -12214,7 +12225,7 @@
         1
       ],
       "url": "https://www.burirammarathon.com",
-      "nextDate": null
+      "nextDate": "2027-01-23"
     },
     {
       "name": "Laguna Phuket Marathon",
@@ -12333,7 +12344,7 @@
         12
       ],
       "url": "https://www.bangsaen21.com",
-      "nextDate": null
+      "nextDate": "2026-12-20"
     },
     {
       "name": "Korat Marathon",
@@ -12351,7 +12362,7 @@
         11
       ],
       "url": "https://www.koratmarathon.com",
-      "nextDate": null
+      "nextDate": "2027-11-06"
     },
     {
       "name": "X-WATERS Thailand",
@@ -12510,7 +12521,7 @@
         11
       ],
       "url": "https://e.vnexpress.net/news/sports/hanoi-midnight-marathon-route-crosses-red-river-5139835.html",
-      "nextDate": "2026-11-29"
+      "nextDate": null
     },
     {
       "name": "Jakarta International Marathon",
@@ -12679,7 +12690,7 @@
         12
       ],
       "url": "https://maratonmonterrey.mx/",
-      "nextDate": null
+      "nextDate": "2026-12-13"
     },
     {
       "name": "Maratón Internacional Lala",
@@ -12711,7 +12722,7 @@
         1
       ],
       "url": "https://www.merida.gob.mx/marathon/",
-      "nextDate": null
+      "nextDate": "2027-01-10"
     },
     {
       "name": "Medio Maratón Internacional Zapopan",
@@ -12841,7 +12852,7 @@
         9
       ],
       "url": "https://www.maratonmedellin.com/",
-      "nextDate": null
+      "nextDate": "2027-09-05"
     },
     {
       "name": "Maratón de Cali",
@@ -12960,7 +12971,7 @@
         11
       ],
       "url": "https://www.granmaratoncr.com/",
-      "nextDate": "2026-11-22"
+      "nextDate": null
     },
     {
       "name": "Maratón La Prensa-Gatorade",
@@ -13025,10 +13036,10 @@
         10
       ],
       "months": [
-        10
+        5
       ],
       "url": "https://tursetsports.com/en/races/gelibolu",
-      "nextDate": null
+      "nextDate": "2027-05-30"
     },
     {
       "name": "Türkiye İş Bankası Istanbul Half Marathon",
@@ -13043,7 +13054,7 @@
         4
       ],
       "url": "https://www.istanbulyarimaratonu.com",
-      "nextDate": null
+      "nextDate": "2027-04-18"
     },
     {
       "name": "International Trabzon Half Marathon",
@@ -13193,7 +13204,7 @@
         5
       ],
       "url": "https://newrun.com.ua",
-      "nextDate": null
+      "nextDate": "2027-05-09"
     },
     {
       "name": "Reykjavik Marathon",
@@ -13292,7 +13303,7 @@
         11
       ],
       "url": "https://bgdmarathon.org/?lang=en",
-      "nextDate": "2026-11-22"
+      "nextDate": null
     },
     {
       "name": "10K Belgrade",
@@ -13425,7 +13436,7 @@
         9
       ],
       "url": "https://sarajevomarathon.ba/en",
-      "nextDate": null
+      "nextDate": "2027-09-12"
     },
     {
       "name": "NLB Podgorica Millennium Run",
@@ -13440,11 +13451,10 @@
         5
       ],
       "months": [
-        10,
         11
       ],
       "url": "https://www.podgorica.run/en/home",
-      "nextDate": null
+      "nextDate": "2027-11-07"
     },
     {
       "name": "Wizz Air Skopje Marathon",
@@ -13565,10 +13575,11 @@
         5
       ],
       "months": [
-        1
+        1,
+        2
       ],
       "url": "https://riyadhmarathon.org/",
-      "nextDate": null
+      "nextDate": "2027-02-06"
     },
     {
       "name": "Al Sharqiyah International Race",
@@ -13583,8 +13594,8 @@
       "months": [
         12
       ],
-      "url": "https://worldathletics.org/competition/calendar-results/results/7226627",
-      "nextDate": null
+      "url": "https://www.runningrace.com.sa/",
+      "nextDate": "2026-12-12"
     },
     {
       "name": "Doha Marathon by Ooredoo",
@@ -13635,7 +13646,7 @@
         10
       ],
       "url": "https://nairobimarathon.com/",
-      "nextDate": null
+      "nextDate": "2027-10-31"
     },
     {
       "name": "Nairobi City Marathon",
@@ -13653,7 +13664,7 @@
         6
       ],
       "url": "https://nairobicitymarathon.com",
-      "nextDate": null
+      "nextDate": "2027-06-06"
     },
     {
       "name": "Eldoret City Marathon",
@@ -13767,7 +13778,7 @@
         11
       ],
       "url": "https://www.egyptianmarathon.com",
-      "nextDate": "2026-11-28"
+      "nextDate": "2027-11-13"
     },
     {
       "name": "Marrakech International Marathon",
@@ -13815,10 +13826,10 @@
         10
       ],
       "months": [
-        5
+        4
       ],
       "url": "https://mirabat.ma",
-      "nextDate": null
+      "nextDate": "2027-04-11"
     },
     {
       "name": "Spiritual Marathon of Fez",
@@ -13903,7 +13914,7 @@
         11
       ],
       "url": "https://www.gulfbank642marathon.com",
-      "nextDate": "2026-11-28"
+      "nextDate": null
     },
     {
       "name": "Amman Marathon",
@@ -13938,7 +13949,7 @@
         11
       ],
       "url": "https://beirutmarathon.org",
-      "nextDate": "2026-11-29"
+      "nextDate": null
     },
     {
       "name": "Great Ethiopian Run",
@@ -13950,10 +13961,11 @@
         10
       ],
       "months": [
+        10,
         11
       ],
       "url": "https://www.ethiopianrun.org",
-      "nextDate": null
+      "nextDate": "2027-10-24"
     },
     {
       "name": "Lake Hawassa Half Marathon",
@@ -13983,6 +13995,7 @@
         5
       ],
       "months": [
+        8,
         9
       ],
       "url": "https://www.rwenzorimarathon.com",
@@ -14071,7 +14084,7 @@
         11
       ],
       "url": "https://www.mida.ci",
-      "nextDate": "2026-11-29"
+      "nextDate": null
     },
     {
       "name": "Diacore Gaborone Marathon",
@@ -14670,6 +14683,6207 @@
         8
       ],
       "url": "https://www.suvamarathon.org/",
+      "nextDate": null
+    },
+    {
+      "name": "Launceston Running Festival",
+      "nameZh": null,
+      "city": "Launceston",
+      "country": "Australia",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10,
+        5
+      ],
+      "months": [
+        5
+      ],
+      "url": "https://www.launcestonrunningfestival.com.au",
+      "nextDate": "2027-05-30"
+    },
+    {
+      "name": "Volta Internacional da Pampulha",
+      "nameZh": null,
+      "city": "Belo Horizonte",
+      "country": "Brazil",
+      "sport": "run",
+      "distancesKm": [
+        18
+      ],
+      "months": [
+        12
+      ],
+      "url": "https://www.yescom.com.br/voltadapampulha/2026/index.asp",
+      "nextDate": "2026-12-06"
+    },
+    {
+      "name": "Maratona de Curitiba",
+      "nameZh": null,
+      "city": "Curitiba",
+      "country": "Brazil",
+      "sport": "run",
+      "distancesKm": [
+        42.195
+      ],
+      "months": [
+        11
+      ],
+      "url": "https://maratonadecuritiba.com.br/",
+      "nextDate": null
+    },
+    {
+      "name": "Meia Maratona Internacional de Florianópolis",
+      "nameZh": null,
+      "city": "Florianópolis",
+      "country": "Brazil",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        5
+      ],
+      "url": "https://www.meiainternacionalflorianopolis.com.br",
+      "nextDate": null
+    },
+    {
+      "name": "Maratona Internacional de Floripa",
+      "nameZh": null,
+      "city": "Florianópolis",
+      "country": "Brazil",
+      "sport": "run",
+      "distancesKm": [
+        42.195
+      ],
+      "months": [
+        8
+      ],
+      "url": "https://www.maratonadefloripa.com.br",
+      "nextDate": "2027-08-28"
+    },
+    {
+      "name": "Meia Maratona do Sol",
+      "nameZh": null,
+      "city": "Natal",
+      "country": "Brazil",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        9
+      ],
+      "url": "https://meiadosol.com.br/",
+      "nextDate": null
+    },
+    {
+      "name": "Maratona Internacional de Porto Alegre",
+      "nameZh": null,
+      "city": "Porto Alegre",
+      "country": "Brazil",
+      "sport": "run",
+      "distancesKm": [
+        42.195
+      ],
+      "months": [
+        5
+      ],
+      "url": "https://www.maratonadeportoalegre.com.br/",
+      "nextDate": null
+    },
+    {
+      "name": "New Balance 42K Porto Alegre",
+      "nameZh": null,
+      "city": "Porto Alegre",
+      "country": "Brazil",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975
+      ],
+      "months": [
+        7,
+        8
+      ],
+      "url": "https://www.newbalance.com.br/nbraceseries",
+      "nextDate": "2027-08-22"
+    },
+    {
+      "name": "Maratona do Rio",
+      "nameZh": null,
+      "city": "Rio de Janeiro",
+      "country": "Brazil",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975
+      ],
+      "months": [
+        5,
+        6
+      ],
+      "url": "https://www.maratonadorio.com.br/pt",
+      "nextDate": "2027-05-30"
+    },
+    {
+      "name": "Meia Maratona Internacional do Rio de Janeiro",
+      "nameZh": null,
+      "city": "Rio de Janeiro",
+      "country": "Brazil",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        8
+      ],
+      "url": "https://www.riodejaneirohalfmarathon.com",
+      "nextDate": null
+    },
+    {
+      "name": "Maratona Salvador",
+      "nameZh": null,
+      "city": "Salvador",
+      "country": "Brazil",
+      "sport": "run",
+      "distancesKm": [
+        42.195
+      ],
+      "months": [
+        9
+      ],
+      "url": "https://www.ticketsports.com.br/e/MARATONA%20SALVADOR%202026-74554",
+      "nextDate": null
+    },
+    {
+      "name": "Maratona Internacional de São Paulo",
+      "nameZh": null,
+      "city": "São Paulo",
+      "country": "Brazil",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        14,
+        7,
+        5
+      ],
+      "months": [
+        4
+      ],
+      "url": "http://www.saopaulomarathonbrazil.com/",
+      "nextDate": "2027-04-04"
+    },
+    {
+      "name": "10K SP Challenge",
+      "nameZh": null,
+      "city": "São Paulo",
+      "country": "Brazil",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        5
+      ],
+      "url": "https://iguanasports.com.br/",
+      "nextDate": null
+    },
+    {
+      "name": "Venus Women's Half Marathon",
+      "nameZh": null,
+      "city": "São Paulo",
+      "country": "Brazil",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        11
+      ],
+      "url": "https://iguanasports.com.br/",
+      "nextDate": null
+    },
+    {
+      "name": "Corrida Internacional de São Silvestre",
+      "nameZh": null,
+      "city": "São Paulo",
+      "country": "Brazil",
+      "sport": "run",
+      "distancesKm": [
+        15
+      ],
+      "months": [
+        12
+      ],
+      "url": "https://www.saosilvestre.com.br/",
+      "nextDate": "2026-12-31"
+    },
+    {
+      "name": "Dez Milhas Garoto",
+      "nameZh": null,
+      "city": "Vitória",
+      "country": "Brazil",
+      "sport": "run",
+      "distancesKm": [
+        16.0934
+      ],
+      "months": [
+        9
+      ],
+      "url": "https://www.dezmilhasgaroto.com.br",
+      "nextDate": null
+    },
+    {
+      "name": "Brunei International Half Marathon",
+      "nameZh": null,
+      "city": "Bandar Seri Begawan",
+      "country": "Brunei",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        12
+      ],
+      "url": "https://www.bruneimarathon.com",
+      "nextDate": "2026-12-06"
+    },
+    {
+      "name": "La Carrera del Pacífico Cali 10K",
+      "nameZh": null,
+      "city": "Cali",
+      "country": "Colombia",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        8
+      ],
+      "url": "https://www.lacarreradelpacifico.com/",
+      "nextDate": null
+    },
+    {
+      "name": "Maratón Cúcuta Metropolitana",
+      "nameZh": null,
+      "city": "Cúcuta",
+      "country": "Colombia",
+      "sport": "run",
+      "distancesKm": [
+        42.195
+      ],
+      "months": [
+        3
+      ],
+      "url": "https://maratoncucutametropolitana.com/",
+      "nextDate": "2027-03-20"
+    },
+    {
+      "name": "Karlovac 10K",
+      "nameZh": null,
+      "city": "Karlovac",
+      "country": "Croatia",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        6
+      ],
+      "url": "https://www.karlovac10.run",
+      "nextDate": null
+    },
+    {
+      "name": "Zagreb Marathon",
+      "nameZh": null,
+      "city": "Zagreb",
+      "country": "Croatia",
+      "sport": "run",
+      "distancesKm": [
+        42.195
+      ],
+      "months": [
+        10
+      ],
+      "url": "https://www.zagreb-marathon.com/en/",
+      "nextDate": "2027-10-10"
+    },
+    {
+      "name": "Mattoni Half Marathon Karlovy Vary",
+      "nameZh": null,
+      "city": "Karlovy Vary",
+      "country": "Czech Republic",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        5
+      ],
+      "url": "https://www.runczech.com",
+      "nextDate": "2027-05-15"
+    },
+    {
+      "name": "Mattoni Half Marathon Olomouc",
+      "nameZh": null,
+      "city": "Olomouc",
+      "country": "Czech Republic",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        6
+      ],
+      "url": "https://www.runczech.com",
+      "nextDate": "2027-06-12"
+    },
+    {
+      "name": "Prague 10K Night Race",
+      "nameZh": null,
+      "city": "Prague",
+      "country": "Czech Republic",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        9
+      ],
+      "url": "https://www.runczech.com",
+      "nextDate": null
+    },
+    {
+      "name": "Mattoni Half Marathon Ústí nad Labem",
+      "nameZh": null,
+      "city": "Ústí nad Labem",
+      "country": "Czech Republic",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        9
+      ],
+      "url": "https://www.runczech.com",
+      "nextDate": null
+    },
+    {
+      "name": "Mattoni Half Marathon České Budějovice",
+      "nameZh": null,
+      "city": "České Budějovice",
+      "country": "Czech Republic",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        5
+      ],
+      "url": "https://www.runczech.com",
+      "nextDate": "2027-05-29"
+    },
+    {
+      "name": "Copenhagen Marathon",
+      "nameZh": null,
+      "city": "Copenhagen",
+      "country": "Denmark",
+      "sport": "run",
+      "distancesKm": [
+        42.195
+      ],
+      "months": [
+        5
+      ],
+      "url": "https://copenhagenmarathon.dk/",
+      "nextDate": "2027-05-09"
+    },
+    {
+      "name": "Djibouti Telecom International Half Marathon",
+      "nameZh": null,
+      "city": "Djibouti",
+      "country": "Djibouti",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        1
+      ],
+      "url": "https://worldathletics.org/competition/calendar-results/results/7237294",
+      "nextDate": null
+    },
+    {
+      "name": "Azkoitia-Azpeitia International Half Marathon",
+      "nameZh": null,
+      "city": "Azpeitia",
+      "country": "Spain",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        3
+      ],
+      "url": "https://www.azkoitiazpeitia.eus",
+      "nextDate": "2027-03-20"
+    },
+    {
+      "name": "Barcelona Half Marathon (Mitja Marató de Barcelona)",
+      "nameZh": null,
+      "city": "Barcelona",
+      "country": "Spain",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        2
+      ],
+      "url": "https://www.mitjamarato.barcelona/",
+      "nextDate": "2027-02-14"
+    },
+    {
+      "name": "Cursa dels Nassos",
+      "nameZh": null,
+      "city": "Barcelona",
+      "country": "Spain",
+      "sport": "run",
+      "distancesKm": [
+        5
+      ],
+      "months": [
+        12
+      ],
+      "url": "https://www.cursadenassos.barcelona",
+      "nextDate": "2026-12-31"
+    },
+    {
+      "name": "Bilbao Night Half Marathon",
+      "nameZh": null,
+      "city": "Bilbao",
+      "country": "Spain",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10
+      ],
+      "months": [
+        10
+      ],
+      "url": "https://www.bilbaonightrun.com",
+      "nextDate": "2027-10-16"
+    },
+    {
+      "name": "10K Bilbao",
+      "nameZh": null,
+      "city": "Bilbao",
+      "country": "Spain",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        3
+      ],
+      "url": "https://www.10kbilbao.com/",
+      "nextDate": "2027-03-06"
+    },
+    {
+      "name": "Maratón BP Castellón",
+      "nameZh": null,
+      "city": "Castellón",
+      "country": "Spain",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        10
+      ],
+      "months": [
+        2
+      ],
+      "url": "https://www.maratonbpcastellon.com/",
+      "nextDate": "2027-02-14"
+    },
+    {
+      "name": "Medio Maratón A Coruña 21",
+      "nameZh": null,
+      "city": "A Coruña",
+      "country": "Spain",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        3
+      ],
+      "url": "https://worldathletics.org/competition/calendar-results/results/7237363",
+      "nextDate": null
+    },
+    {
+      "name": "10 km en Ruta Villa de Laredo",
+      "nameZh": null,
+      "city": "Laredo",
+      "country": "Spain",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        4
+      ],
+      "url": "https://10kmlaredo.es",
+      "nextDate": "2027-04-10"
+    },
+    {
+      "name": "Madrid Half Marathon (Medio Maratón de Madrid)",
+      "nameZh": null,
+      "city": "Madrid",
+      "country": "Spain",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        3
+      ],
+      "url": "https://en.mediomaratonmadrid.es/",
+      "nextDate": null
+    },
+    {
+      "name": "Madrid Vintage Run",
+      "nameZh": null,
+      "city": "Madrid",
+      "country": "Spain",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        5
+      ],
+      "url": "https://madridvintagerun.com/",
+      "nextDate": null
+    },
+    {
+      "name": "San Silvestre Vallecana",
+      "nameZh": null,
+      "city": "Madrid",
+      "country": "Spain",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        12
+      ],
+      "url": "https://www.sansilvestrevallecana.com",
+      "nextDate": "2026-12-31"
+    },
+    {
+      "name": "Maratón Murcia Costa Cálida",
+      "nameZh": null,
+      "city": "Murcia",
+      "country": "Spain",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        10
+      ],
+      "months": [
+        2
+      ],
+      "url": "https://www.maratonmurcia.com",
+      "nextDate": null
+    },
+    {
+      "name": "Málaga Half Marathon",
+      "nameZh": null,
+      "city": "Málaga",
+      "country": "Spain",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        3
+      ],
+      "url": "https://en.mediamaratonmalaga.com/",
+      "nextDate": "2027-03-07"
+    },
+    {
+      "name": "Generali Maratón de Málaga",
+      "nameZh": null,
+      "city": "Málaga",
+      "country": "Spain",
+      "sport": "run",
+      "distancesKm": [
+        42.195
+      ],
+      "months": [
+        11
+      ],
+      "url": "https://www.generalimaratonmalaga.com/",
+      "nextDate": null
+    },
+    {
+      "name": "10K Gimnástica de Ulía",
+      "nameZh": null,
+      "city": "San Sebastián",
+      "country": "Spain",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        2
+      ],
+      "url": "https://www.10kgimnasticaulia.com/es",
+      "nextDate": "2027-02-14"
+    },
+    {
+      "name": "Mitja Marató Internacional Vila de Santa Pola",
+      "nameZh": null,
+      "city": "Santa Pola",
+      "country": "Spain",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10
+      ],
+      "months": [
+        1
+      ],
+      "url": "http://www.mitjasantapola.com",
+      "nextDate": "2027-01-24"
+    },
+    {
+      "name": "Medio Maratón de Sevilla",
+      "nameZh": null,
+      "city": "Seville",
+      "country": "Spain",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        12
+      ],
+      "url": "https://en.mediomaratondesevilla.es/",
+      "nextDate": "2026-12-13"
+    },
+    {
+      "name": "10K Valencia Ibercaja",
+      "nameZh": null,
+      "city": "Valencia",
+      "country": "Spain",
+      "sport": "run",
+      "distancesKm": [
+        10,
+        5
+      ],
+      "months": [
+        1
+      ],
+      "url": "https://www.10kvalencia.com",
+      "nextDate": "2027-01-10"
+    },
+    {
+      "name": "Tallinn Marathon",
+      "nameZh": null,
+      "city": "Tallinn",
+      "country": "Estonia",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975
+      ],
+      "months": [
+        9
+      ],
+      "url": "https://www.tallinnmarathon.ee",
+      "nextDate": null
+    },
+    {
+      "name": "Corrida de Houilles",
+      "nameZh": null,
+      "city": "Houilles",
+      "country": "France",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        12
+      ],
+      "url": "https://www.corrida-de-houilles.fr/",
+      "nextDate": "2026-12-27"
+    },
+    {
+      "name": "Corrida Internationale de Langueux",
+      "nameZh": null,
+      "city": "Langueux",
+      "country": "France",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        6
+      ],
+      "url": "https://www.corridadelangueux.com",
+      "nextDate": "2027-06-18"
+    },
+    {
+      "name": "20 km de Paris",
+      "nameZh": null,
+      "city": "Paris",
+      "country": "France",
+      "sport": "run",
+      "distancesKm": [
+        20
+      ],
+      "months": [
+        10
+      ],
+      "url": "https://harmonie-mutuelle.20kmparis.com/",
+      "nextDate": "2027-10-10"
+    },
+    {
+      "name": "10KM Port Gentil",
+      "nameZh": null,
+      "city": "Port-Gentil",
+      "country": "Gabon",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        6
+      ],
+      "url": "https://www.rungabon.com",
+      "nextDate": null
+    },
+    {
+      "name": "Antrim Coast Half Marathon",
+      "nameZh": null,
+      "city": "Larne",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        5
+      ],
+      "months": [
+        8
+      ],
+      "url": "https://www.antrimcoasthalfmarathon.com",
+      "nextDate": "2027-08-29"
+    },
+    {
+      "name": "Dresden HALF",
+      "nameZh": null,
+      "city": "Dresden",
+      "country": "Germany",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        5
+      ],
+      "months": [
+        9
+      ],
+      "url": "https://www.dresden-half.com",
+      "nextDate": "2027-09-05"
+    },
+    {
+      "name": "Hannover Marathon",
+      "nameZh": null,
+      "city": "Hannover",
+      "country": "Germany",
+      "sport": "run",
+      "distancesKm": [
+        42.195
+      ],
+      "months": [
+        4
+      ],
+      "url": "https://www.marathon-hannover.de",
+      "nextDate": "2027-04-11"
+    },
+    {
+      "name": "Hamburg Half Marathon",
+      "nameZh": null,
+      "city": "Hamburg",
+      "country": "Germany",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        6
+      ],
+      "url": "https://www.hamburg-halbmarathon.de",
+      "nextDate": "2027-06-27"
+    },
+    {
+      "name": "Generali Köln Marathon",
+      "nameZh": null,
+      "city": "Cologne",
+      "country": "Germany",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975
+      ],
+      "months": [
+        10
+      ],
+      "url": "https://generali-koeln-marathon.de/",
+      "nextDate": "2027-10-03"
+    },
+    {
+      "name": "Marathon München",
+      "nameZh": null,
+      "city": "Munich",
+      "country": "Germany",
+      "sport": "run",
+      "distancesKm": [
+        42.195
+      ],
+      "months": [
+        10
+      ],
+      "url": "https://marathonmuenchen.org",
+      "nextDate": null
+    },
+    {
+      "name": "Dreikönigslauf Schwäbisch Hall",
+      "nameZh": null,
+      "city": "Schwäbisch Hall",
+      "country": "Germany",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        1
+      ],
+      "url": "https://3koenigslauf.de/",
+      "nextDate": "2027-01-06"
+    },
+    {
+      "name": "Telkomsel Digiland Run",
+      "nameZh": null,
+      "city": "Jakarta",
+      "country": "Indonesia",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10
+      ],
+      "months": [
+        5
+      ],
+      "url": "https://digiland.co.id/",
+      "nextDate": null
+    },
+    {
+      "name": "Pertamina Eco RunFest",
+      "nameZh": null,
+      "city": "Jakarta",
+      "country": "Indonesia",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        12
+      ],
+      "url": "https://www.pertaminaecorunfest.com",
+      "nextDate": "2026-12-06"
+    },
+    {
+      "name": "PLN Electric Run",
+      "nameZh": null,
+      "city": "South Tangerang",
+      "country": "Indonesia",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        11
+      ],
+      "url": "https://www.plnelectricrun.id",
+      "nextDate": null
+    },
+    {
+      "name": "IndianOil WNC Navy Half Marathon",
+      "nameZh": null,
+      "city": "Mumbai",
+      "country": "India",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        11
+      ],
+      "url": "https://wncnavyhalfmarathon.com/",
+      "nextDate": null
+    },
+    {
+      "name": "Bajaj Pune Marathon",
+      "nameZh": null,
+      "city": "Pune",
+      "country": "India",
+      "sport": "run",
+      "distancesKm": [
+        42.195
+      ],
+      "months": [
+        12
+      ],
+      "url": "https://bajajpunemarathon.com/",
+      "nextDate": "2026-12-13"
+    },
+    {
+      "name": "AXA Raheny 5",
+      "nameZh": null,
+      "city": "Dublin",
+      "country": "Ireland",
+      "sport": "run",
+      "distancesKm": [
+        8.0467
+      ],
+      "months": [
+        1
+      ],
+      "url": "https://www.raheny5.ie",
+      "nextDate": "2027-01-31"
+    },
+    {
+      "name": "Dublin Marathon",
+      "nameZh": null,
+      "city": "Dublin",
+      "country": "Ireland",
+      "sport": "run",
+      "distancesKm": [
+        42.195
+      ],
+      "months": [
+        10
+      ],
+      "url": "https://www.irishlifedublinmarathon.ie",
+      "nextDate": "2027-10-24"
+    },
+    {
+      "name": "BOclassic Alto Adige",
+      "nameZh": null,
+      "city": "Bolzano",
+      "country": "Italy",
+      "sport": "run",
+      "distancesKm": [
+        10,
+        5
+      ],
+      "months": [
+        12
+      ],
+      "url": "https://www.boclassic.it",
+      "nextDate": "2026-12-31"
+    },
+    {
+      "name": "Milano Marathon",
+      "nameZh": null,
+      "city": "Milan",
+      "country": "Italy",
+      "sport": "run",
+      "distancesKm": [
+        42.195
+      ],
+      "months": [
+        4
+      ],
+      "url": "https://www.milanomarathon.it/",
+      "nextDate": "2027-04-04"
+    },
+    {
+      "name": "Stramilano Half Marathon",
+      "nameZh": null,
+      "city": "Milan",
+      "country": "Italy",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10,
+        5
+      ],
+      "months": [
+        3,
+        5
+      ],
+      "url": "https://www.stramilano.it/",
+      "nextDate": "2027-03-21"
+    },
+    {
+      "name": "Milano21 Half Marathon",
+      "nameZh": null,
+      "city": "Milan",
+      "country": "Italy",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10
+      ],
+      "months": [
+        11
+      ],
+      "url": "https://followyourpassion.it/milano21/",
+      "nextDate": "2027-11-28"
+    },
+    {
+      "name": "Napoli City Half Marathon",
+      "nameZh": null,
+      "city": "Naples",
+      "country": "Italy",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        2
+      ],
+      "url": "https://www.napolirunning.com/",
+      "nextDate": "2027-02-21"
+    },
+    {
+      "name": "Maratona di Ravenna Città d'Arte",
+      "nameZh": null,
+      "city": "Ravenna",
+      "country": "Italy",
+      "sport": "run",
+      "distancesKm": [
+        42.195
+      ],
+      "months": [
+        11
+      ],
+      "url": "https://maratonadiravenna.com/wp/",
+      "nextDate": null
+    },
+    {
+      "name": "RomaOstia Half Marathon",
+      "nameZh": null,
+      "city": "Rome",
+      "country": "Italy",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        3
+      ],
+      "url": "https://www.romaostia.it",
+      "nextDate": null
+    },
+    {
+      "name": "Rome Half Marathon",
+      "nameZh": null,
+      "city": "Rome",
+      "country": "Italy",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        10
+      ],
+      "url": "https://www.romehalfmarathon.it/",
+      "nextDate": "2027-10-17"
+    },
+    {
+      "name": "Venicemarathon",
+      "nameZh": null,
+      "city": "Venice",
+      "country": "Italy",
+      "sport": "run",
+      "distancesKm": [
+        42.195
+      ],
+      "months": [
+        10
+      ],
+      "url": "https://www.venicemarathon.it",
+      "nextDate": null
+    },
+    {
+      "name": "Red Sea Half Marathon",
+      "nameZh": null,
+      "city": "Aqaba",
+      "country": "Jordan",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        12
+      ],
+      "url": "https://runjordan.com/red-sea-marathon",
+      "nextDate": "2026-12-04"
+    },
+    {
+      "name": "Gifu Half Marathon",
+      "nameZh": null,
+      "city": "Gifu",
+      "country": "Japan",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        4
+      ],
+      "url": "https://www.gifu-marathon.jp/en/",
+      "nextDate": "2027-04-25"
+    },
+    {
+      "name": "Hofu Yomiuri Marathon",
+      "nameZh": null,
+      "city": "Hofu",
+      "country": "Japan",
+      "sport": "run",
+      "distancesKm": [
+        42.195
+      ],
+      "months": [
+        12
+      ],
+      "url": "https://hofu-yomiuri.jp/",
+      "nextDate": "2026-12-06"
+    },
+    {
+      "name": "Issyk-Kul Run the Silk Road Marathon",
+      "nameZh": null,
+      "city": "Cholpon-Ata",
+      "country": "Kyrgyzstan",
+      "sport": "run",
+      "distancesKm": [
+        42.195
+      ],
+      "months": [
+        5
+      ],
+      "url": "https://runthesilkroad.com/",
+      "nextDate": null
+    },
+    {
+      "name": "Rimi Riga Marathon",
+      "nameZh": null,
+      "city": "Riga",
+      "country": "Latvia",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        10
+      ],
+      "months": [
+        5
+      ],
+      "url": "https://rimirigamarathon.com/en/",
+      "nextDate": "2027-05-16"
+    },
+    {
+      "name": "Vilnius Marathon",
+      "nameZh": null,
+      "city": "Vilnius",
+      "country": "Lithuania",
+      "sport": "run",
+      "distancesKm": [
+        42.195
+      ],
+      "months": [
+        9
+      ],
+      "url": "https://worldathletics.org/competition/calendar-results/results/7239220",
+      "nextDate": null
+    },
+    {
+      "name": "Wecasablanca International Challenge 10K",
+      "nameZh": null,
+      "city": "Casablanca",
+      "country": "Morocco",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        5
+      ],
+      "url": "https://casaevents.ma/",
+      "nextDate": null
+    },
+    {
+      "name": "Semi-Marathon International de Tamesna",
+      "nameZh": null,
+      "city": "Tamesna",
+      "country": "Morocco",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        2
+      ],
+      "url": "https://www.marathontamesna.com",
+      "nextDate": null
+    },
+    {
+      "name": "Langkawi International Half Marathon",
+      "nameZh": null,
+      "city": "Langkawi",
+      "country": "Malaysia",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        12
+      ],
+      "url": "https://www.langkawirunners.com",
+      "nextDate": "2026-12-12"
+    },
+    {
+      "name": "Medio Maratón Internacional de Guadalajara",
+      "nameZh": null,
+      "city": "Guadalajara",
+      "country": "Mexico",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        2
+      ],
+      "url": "https://www.21kgdl.com",
+      "nextDate": "2027-02-21"
+    },
+    {
+      "name": "10 km Internacional Guadalajara Bomberos",
+      "nameZh": null,
+      "city": "Guadalajara",
+      "country": "Mexico",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        8
+      ],
+      "url": "https://portal.comudeguadalajara.gob.mx",
+      "nextDate": null
+    },
+    {
+      "name": "Maratón Internacional de Guadalajara",
+      "nameZh": null,
+      "city": "Guadalajara",
+      "country": "Mexico",
+      "sport": "run",
+      "distancesKm": [
+        42.195
+      ],
+      "months": [
+        11
+      ],
+      "url": "https://www.maratongdl.com",
+      "nextDate": null
+    },
+    {
+      "name": "November Run Gevgelija",
+      "nameZh": null,
+      "city": "Gevgelija",
+      "country": "North Macedonia",
+      "sport": "run",
+      "distancesKm": [
+        10,
+        5
+      ],
+      "months": [
+        11
+      ],
+      "url": "https://novemberrun.com/",
+      "nextDate": null
+    },
+    {
+      "name": "Enschede Marathon",
+      "nameZh": null,
+      "city": "Enschede",
+      "country": "Netherlands",
+      "sport": "run",
+      "distancesKm": [
+        42.195
+      ],
+      "months": [
+        4
+      ],
+      "url": "https://www.enschedemarathon.nl/",
+      "nextDate": "2027-04-11"
+    },
+    {
+      "name": "Lok Sahaita Marathon",
+      "nameZh": null,
+      "city": "Sukkur",
+      "country": "Pakistan",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        10
+      ],
+      "months": [
+        12
+      ],
+      "url": "https://loksahaita.org/",
+      "nextDate": "2026-12-20"
+    },
+    {
+      "name": "Media Maratón del Callao",
+      "nameZh": null,
+      "city": "Callao",
+      "country": "Peru",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        10
+      ],
+      "url": "https://perurunners.com/evento/media-maraton-del-callao-10k-2026/",
+      "nextDate": null
+    },
+    {
+      "name": "Media Maratón de Lima",
+      "nameZh": null,
+      "city": "Lima",
+      "country": "Peru",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        8
+      ],
+      "url": "https://mediamaratondelima.com.pe/",
+      "nextDate": null
+    },
+    {
+      "name": "Poznań Half Marathon",
+      "nameZh": null,
+      "city": "Poznań",
+      "country": "Poland",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        4
+      ],
+      "url": "https://halfmarathon.poznan.pl/",
+      "nextDate": "2027-04-11"
+    },
+    {
+      "name": "Recordowa Dziesiątka",
+      "nameZh": null,
+      "city": "Poznań",
+      "country": "Poland",
+      "sport": "run",
+      "distancesKm": [
+        10,
+        5
+      ],
+      "months": [
+        3
+      ],
+      "url": "https://recordowadziesiatka.pl",
+      "nextDate": null
+    },
+    {
+      "name": "Warsaw Half Marathon",
+      "nameZh": null,
+      "city": "Warsaw",
+      "country": "Poland",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        3
+      ],
+      "url": "https://polmaratonwarszawski.com/en/",
+      "nextDate": "2027-03-14"
+    },
+    {
+      "name": "Praski Night Half Marathon",
+      "nameZh": null,
+      "city": "Warsaw",
+      "country": "Poland",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        9
+      ],
+      "url": "https://www.polmaratonpraski.pl",
+      "nextDate": "2027-09-04"
+    },
+    {
+      "name": "Warsaw Marathon",
+      "nameZh": null,
+      "city": "Warsaw",
+      "country": "Poland",
+      "sport": "run",
+      "distancesKm": [
+        42.195
+      ],
+      "months": [
+        9
+      ],
+      "url": "https://www.warsawmarathon.com",
+      "nextDate": null
+    },
+    {
+      "name": "DOZ Maraton Łódź",
+      "nameZh": null,
+      "city": "Łódź",
+      "country": "Poland",
+      "sport": "run",
+      "distancesKm": [
+        42.195
+      ],
+      "months": [
+        4
+      ],
+      "url": "https://lodzmaraton.pl/",
+      "nextDate": null
+    },
+    {
+      "name": "Europe Marathon",
+      "nameZh": null,
+      "city": "Aveiro",
+      "country": "Portugal",
+      "sport": "run",
+      "distancesKm": [
+        42.195
+      ],
+      "months": [
+        4
+      ],
+      "url": "https://europemarathon.eu/en/",
+      "nextDate": "2027-04-24"
+    },
+    {
+      "name": "Meia Maratona de Cascais",
+      "nameZh": null,
+      "city": "Cascais",
+      "country": "Portugal",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10,
+        5
+      ],
+      "months": [
+        2
+      ],
+      "url": "https://www.meiamaratonadecascais.pt",
+      "nextDate": "2027-02-07"
+    },
+    {
+      "name": "Porto Half Marathon",
+      "nameZh": null,
+      "city": "Porto",
+      "country": "Portugal",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        9
+      ],
+      "url": "https://meiamaratonadoporto.com/",
+      "nextDate": "2027-09-19"
+    },
+    {
+      "name": "Porto Marathon",
+      "nameZh": null,
+      "city": "Porto",
+      "country": "Portugal",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        10
+      ],
+      "months": [
+        11
+      ],
+      "url": "https://maratonadoporto.com/",
+      "nextDate": "2027-11-07"
+    },
+    {
+      "name": "tRUNsylvania International 10K Brașov",
+      "nameZh": null,
+      "city": "Brașov",
+      "country": "Romania",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        10
+      ],
+      "url": "https://www.brasovrun.ro",
+      "nextDate": "2027-10-03"
+    },
+    {
+      "name": "Bucharest International Half Marathon",
+      "nameZh": null,
+      "city": "Bucharest",
+      "country": "Romania",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        4
+      ],
+      "url": "https://www.bucharest.run",
+      "nextDate": null
+    },
+    {
+      "name": "tRUNsylvania International 10K Cluj",
+      "nameZh": null,
+      "city": "Cluj-Napoca",
+      "country": "Romania",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        6
+      ],
+      "url": "https://www.clujrun.ro",
+      "nextDate": null
+    },
+    {
+      "name": "Ljubljana Marathon",
+      "nameZh": null,
+      "city": "Ljubljana",
+      "country": "Slovenia",
+      "sport": "run",
+      "distancesKm": [
+        42.195
+      ],
+      "months": [
+        10
+      ],
+      "url": "https://ljubljanskimaraton.si/en/",
+      "nextDate": "2027-10-16"
+    },
+    {
+      "name": "Bratislava Marathon",
+      "nameZh": null,
+      "city": "Bratislava",
+      "country": "Slovakia",
+      "sport": "run",
+      "distancesKm": [
+        42.195
+      ],
+      "months": [
+        4
+      ],
+      "url": "https://www.bratislavamarathon.com/",
+      "nextDate": "2027-04-10"
+    },
+    {
+      "name": "Telekom Night Run Bratislava",
+      "nameZh": null,
+      "city": "Bratislava",
+      "country": "Slovakia",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        9
+      ],
+      "url": "https://bratislavamarathon.sk/event/telekom-night-run/",
+      "nextDate": "2027-09-04"
+    },
+    {
+      "name": "Košice Peace Marathon",
+      "nameZh": null,
+      "city": "Košice",
+      "country": "Slovakia",
+      "sport": "run",
+      "distancesKm": [
+        42.195
+      ],
+      "months": [
+        10
+      ],
+      "url": "https://www.kosicemarathon.com/?lang=en",
+      "nextDate": null
+    },
+    {
+      "name": "Night Run Prievidza",
+      "nameZh": null,
+      "city": "Prievidza",
+      "country": "Slovakia",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        9
+      ],
+      "url": "https://nightrunprievidza.sk",
+      "nextDate": null
+    },
+    {
+      "name": "Stockholm Half Marathon",
+      "nameZh": null,
+      "city": "Stockholm",
+      "country": "Sweden",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        8
+      ],
+      "url": "https://www.stockholmhalvmarathon.se/",
+      "nextDate": null
+    },
+    {
+      "name": "Scenic Half Marathon Chanthaburi",
+      "nameZh": null,
+      "city": "Chanthaburi",
+      "country": "Thailand",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        6
+      ],
+      "url": "http://www.scenicmarathon.com",
+      "nextDate": null
+    },
+    {
+      "name": "Bangsaen10",
+      "nameZh": null,
+      "city": "Chonburi",
+      "country": "Thailand",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        9
+      ],
+      "url": "https://www.bangsaen10.com/",
+      "nextDate": null
+    },
+    {
+      "name": "Scenic Half Marathon Krabi",
+      "nameZh": null,
+      "city": "Krabi",
+      "country": "Thailand",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        9
+      ],
+      "url": "http://www.scenicmarathon.com",
+      "nextDate": null
+    },
+    {
+      "name": "Mae Moh Half Marathon",
+      "nameZh": null,
+      "city": "Lampang",
+      "country": "Thailand",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        10
+      ],
+      "url": "https://worldathletics.org/competition/calendar-results/results/7244746",
+      "nextDate": null
+    },
+    {
+      "name": "Scenic Half Marathon Nakhon Phanom",
+      "nameZh": null,
+      "city": "Nakhon Phanom",
+      "country": "Thailand",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        12
+      ],
+      "url": "http://www.scenicmarathon.com",
+      "nextDate": "2026-12-13"
+    },
+    {
+      "name": "Scenic Half Marathon Pranburi",
+      "nameZh": null,
+      "city": "Pranburi",
+      "country": "Thailand",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        2
+      ],
+      "url": "http://www.scenicmarathon.com",
+      "nextDate": null
+    },
+    {
+      "name": "Scenic Half Marathon Rayong",
+      "nameZh": null,
+      "city": "Rayong",
+      "country": "Thailand",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        8
+      ],
+      "url": "http://www.scenicmarathon.com",
+      "nextDate": null
+    },
+    {
+      "name": "HATYAi21",
+      "nameZh": null,
+      "city": "Hat Yai",
+      "country": "Thailand",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        5
+      ],
+      "url": "https://www.hatyai21.com/",
+      "nextDate": null
+    },
+    {
+      "name": "Songkhla Marathon",
+      "nameZh": null,
+      "city": "Songkhla",
+      "country": "Thailand",
+      "sport": "run",
+      "distancesKm": [
+        42.195
+      ],
+      "months": [
+        8
+      ],
+      "url": "https://songkhlamarathon.com",
+      "nextDate": null
+    },
+    {
+      "name": "Yala Marathon",
+      "nameZh": null,
+      "city": "Yala",
+      "country": "Thailand",
+      "sport": "run",
+      "distancesKm": [
+        42.195
+      ],
+      "months": [
+        7
+      ],
+      "url": "https://yalamarathon.com/",
+      "nextDate": null
+    },
+    {
+      "name": "International Mersin Marathon",
+      "nameZh": null,
+      "city": "Mersin",
+      "country": "Turkey",
+      "sport": "run",
+      "distancesKm": [
+        42.195
+      ],
+      "months": [
+        12
+      ],
+      "url": "https://www.mbbspor.org",
+      "nextDate": "2026-12-13"
+    },
+    {
+      "name": "Burj2Burj Half Marathon",
+      "nameZh": null,
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        1,
+        2
+      ],
+      "url": "https://www.burj2burj.com/",
+      "nextDate": "2027-01-24"
+    },
+    {
+      "name": "B.A.A. 5K",
+      "nameZh": null,
+      "city": "Boston",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        5
+      ],
+      "months": [
+        4
+      ],
+      "url": "https://www.baa.org/races/baa-5k",
+      "nextDate": null
+    },
+    {
+      "name": "B.A.A. 10K",
+      "nameZh": null,
+      "city": "Boston",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        6
+      ],
+      "url": "https://www.baa.org/races/baa-10k",
+      "nextDate": null
+    },
+    {
+      "name": "Bank of America Chicago 13.1",
+      "nameZh": null,
+      "city": "Chicago",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        6
+      ],
+      "url": "https://www.chicago13point1.com/",
+      "nextDate": "2027-06-06"
+    },
+    {
+      "name": "Publix Atlanta Half Marathon",
+      "nameZh": null,
+      "city": "Atlanta",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        3
+      ],
+      "url": "https://www.atlantatrackclub.org/",
+      "nextDate": null
+    },
+    {
+      "name": "Manchester Road Race",
+      "nameZh": null,
+      "city": "Manchester, CT",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        7.64
+      ],
+      "months": [
+        11
+      ],
+      "url": "https://manchesterroadrace.com/",
+      "nextDate": null
+    },
+    {
+      "name": "Mastercard New York Mini 10K",
+      "nameZh": null,
+      "city": "New York",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        6
+      ],
+      "url": "https://www.nyrr.org/races/mastercardnewyorkmini10kwomensrace",
+      "nextDate": null
+    },
+    {
+      "name": "Abbott Dash to the Finish Line 5K",
+      "nameZh": null,
+      "city": "New York",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        5
+      ],
+      "months": [
+        10
+      ],
+      "url": "https://www.nyrr.org/races/abbottdashtothefinishline5k",
+      "nextDate": null
+    },
+    {
+      "name": "Halong Bay Heritage Marathon",
+      "nameZh": null,
+      "city": "Ha Long",
+      "country": "Vietnam",
+      "sport": "run",
+      "distancesKm": [
+        42.195
+      ],
+      "months": [
+        11
+      ],
+      "url": "https://halongmarathon.com/",
+      "nextDate": null
+    },
+    {
+      "name": "Absa Marathon",
+      "nameZh": null,
+      "city": "Lusaka",
+      "country": "Zambia",
+      "sport": "run",
+      "distancesKm": [
+        42.195
+      ],
+      "months": [
+        9
+      ],
+      "url": "https://www.absamarathon.run",
+      "nextDate": null
+    },
+    {
+      "name": "Panasonic Pacers Summer Vitality Run",
+      "nameZh": "Panasonic 飛達迎夏慈善活力跑",
+      "city": "Hong Kong",
+      "country": "",
+      "sport": "run",
+      "distancesKm": [
+        10,
+        3
+      ],
+      "months": [
+        4
+      ],
+      "url": "https://pacersrun.sportsoho.com/en/event-information",
+      "nextDate": null
+    },
+    {
+      "name": "Tainan Baosheng Cup National Marathon",
+      "nameZh": "台南保生盃全國馬拉松",
+      "city": "Tainan",
+      "country": "Taiwan",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        9.5,
+        5
+      ],
+      "months": [
+        2
+      ],
+      "url": "https://irunner.biji.co/BaoSheng2027",
+      "nextDate": "2027-02-14"
+    },
+    {
+      "name": "Jiji Zhuoshui River International Half Marathon",
+      "nameZh": "集集濁水溪半程國際馬拉松",
+      "city": "Nantou",
+      "country": "Taiwan",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        13.14,
+        5.2
+      ],
+      "months": [
+        3
+      ],
+      "url": "https://irunner.biji.co/JijiTownship2027",
+      "nextDate": "2027-03-21"
+    },
+    {
+      "name": "Taichung TCCA Charity Marathon",
+      "nameZh": "臺中資訊盃公益馬拉松",
+      "city": "Taichung",
+      "country": "Taiwan",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        12,
+        5
+      ],
+      "months": [
+        1
+      ],
+      "url": "https://irunner.biji.co/2027TCCA",
+      "nextDate": "2027-01-24"
+    },
+    {
+      "name": "Hsinchu City Marathon",
+      "nameZh": "新竹城市馬拉松",
+      "city": "Hsinchu",
+      "country": "Taiwan",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        9,
+        4
+      ],
+      "months": [
+        12
+      ],
+      "url": "https://irunner.biji.co/HSINCHUCITY2026",
+      "nextDate": "2026-12-06"
+    },
+    {
+      "name": "Food Safety Cup Marathon",
+      "nameZh": "食安盃馬拉松",
+      "city": "Taichung",
+      "country": "Taiwan",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        10,
+        5
+      ],
+      "months": [
+        12
+      ],
+      "url": "https://irunner.biji.co/2026Foodsafetymarathon",
+      "nextDate": "2026-12-19"
+    },
+    {
+      "name": "ZEPRO RUN National Half Marathon – New Taipei",
+      "nameZh": "ZEPRO RUN全國半程馬拉松－新北場",
+      "city": "New Taipei",
+      "country": "Taiwan",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10,
+        4.5
+      ],
+      "months": [
+        3
+      ],
+      "url": "https://www.ctrun.com.tw/Activity?EventMain_ID=374",
+      "nextDate": "2027-03-07"
+    },
+    {
+      "name": "Cathay Wellness Walk",
+      "nameZh": "國泰金控健康走",
+      "city": "Taipei",
+      "country": "Taiwan",
+      "sport": "walk",
+      "distancesKm": [
+        10,
+        5,
+        3
+      ],
+      "months": [
+        3
+      ],
+      "url": "https://irunner.biji.co/cathaywellness-WALK2027",
+      "nextDate": "2027-03-20"
+    },
+    {
+      "name": "Sun Moon Lake Marathon",
+      "nameZh": "日月潭環湖馬拉松",
+      "city": "Nantou",
+      "country": "Taiwan",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        29,
+        6
+      ],
+      "months": [
+        11
+      ],
+      "url": "https://irunner.biji.co/sunmoonlakemarathon2026",
+      "nextDate": null
+    },
+    {
+      "name": "Chang Gung Memorial Hospital Yungching Cup Road Race",
+      "nameZh": "長庚紀念醫院永慶盃路跑",
+      "city": "Taipei",
+      "country": "Taiwan",
+      "sport": "run",
+      "distancesKm": [
+        10.5,
+        3
+      ],
+      "months": [
+        9
+      ],
+      "url": "https://www.sportsnet.org.tw/schedule.php",
+      "nextDate": null
+    },
+    {
+      "name": "Nagano Marathon",
+      "nameZh": "長野馬拉松",
+      "city": "Nagano",
+      "country": "Japan",
+      "sport": "run",
+      "distancesKm": [
+        42.195
+      ],
+      "months": [
+        4
+      ],
+      "url": "https://www.naganomarathon.gr.jp/",
+      "nextDate": "2027-04-18"
+    },
+    {
+      "name": "Kitakyushu Marathon",
+      "nameZh": "北九州馬拉松",
+      "city": "Kitakyushu",
+      "country": "Japan",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        20.7
+      ],
+      "months": [
+        2
+      ],
+      "url": "https://kitakyushu-marathon.jp/",
+      "nextDate": "2027-02-21"
+    },
+    {
+      "name": "Kochi Ryoma Marathon",
+      "nameZh": "高知龍馬馬拉松",
+      "city": "Kochi",
+      "country": "Japan",
+      "sport": "run",
+      "distancesKm": [
+        42.195
+      ],
+      "months": [
+        2
+      ],
+      "url": "https://www.ryoma-marathon.jp/",
+      "nextDate": "2027-02-21"
+    },
+    {
+      "name": "Tokushima Marathon",
+      "nameZh": "德島馬拉松",
+      "city": "Tokushima",
+      "country": "Japan",
+      "sport": "run",
+      "distancesKm": [
+        42.195
+      ],
+      "months": [
+        3
+      ],
+      "url": "https://tokushima-marathon.jp/",
+      "nextDate": "2027-03-14"
+    },
+    {
+      "name": "Nara Marathon",
+      "nameZh": "奈良馬拉松",
+      "city": "Nara",
+      "country": "Japan",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        10
+      ],
+      "months": [
+        12
+      ],
+      "url": "https://www.nara-marathon.jp/",
+      "nextDate": "2026-12-13"
+    },
+    {
+      "name": "Okayama Marathon",
+      "nameZh": "岡山馬拉松",
+      "city": "Okayama",
+      "country": "Japan",
+      "sport": "run",
+      "distancesKm": [
+        42.195
+      ],
+      "months": [
+        11
+      ],
+      "url": "https://www.okayamamarathon.jp/",
+      "nextDate": null
+    },
+    {
+      "name": "Miyazaki Two Day March Kobayashi (みやざきツーデーマーチこばやし)",
+      "nameZh": null,
+      "city": "Kobayashi",
+      "country": "Japan",
+      "sport": "walk",
+      "distancesKm": [
+        30,
+        20,
+        10,
+        5
+      ],
+      "months": [
+        2
+      ],
+      "url": "https://jwalking.jp/zenkoku/miyazaki2027/",
+      "nextDate": "2027-02-27"
+    },
+    {
+      "name": "Tadataka Edo-iri Four Day Walk (忠敬江戸入りフォーデーウオーク)",
+      "nameZh": null,
+      "city": "Katori",
+      "country": "Japan",
+      "sport": "walk",
+      "distancesKm": [
+        38,
+        30,
+        25,
+        10,
+        8
+      ],
+      "months": [
+        1
+      ],
+      "url": "https://jwalking.jp/zenkoku/tadataka2027/",
+      "nextDate": "2027-01-21"
+    },
+    {
+      "name": "Odawara Castle Town Two Day March (城下町小田原ツーデーマーチ)",
+      "nameZh": null,
+      "city": "Odawara",
+      "country": "Japan",
+      "sport": "walk",
+      "distancesKm": [
+        20,
+        10,
+        5
+      ],
+      "months": [
+        11
+      ],
+      "url": "https://jwalking.jp/zenkoku/kanto/odawara2026/",
+      "nextDate": null
+    },
+    {
+      "name": "Hapcheon Cherry Blossom Marathon",
+      "nameZh": null,
+      "city": "Hapcheon",
+      "country": "South Korea",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        10,
+        5
+      ],
+      "months": [
+        3,
+        4
+      ],
+      "url": "http://www.hcmrt.or.kr/ko/index.html",
+      "nextDate": "2027-03-28"
+    },
+    {
+      "name": "Busan Dadaepo Marathon",
+      "nameZh": null,
+      "city": "Busan",
+      "country": "South Korea",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10,
+        5
+      ],
+      "months": [
+        3
+      ],
+      "url": "http://dadaeporun.kr/",
+      "nextDate": "2027-03-14"
+    },
+    {
+      "name": "Kim Dae-jung Peace Marathon",
+      "nameZh": null,
+      "city": "Seoul",
+      "country": "South Korea",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10,
+        5
+      ],
+      "months": [
+        3
+      ],
+      "url": "http://kdjrun.kr/",
+      "nextDate": "2027-03-27"
+    },
+    {
+      "name": "Gimpo Hangang Marathon",
+      "nameZh": null,
+      "city": "Gimpo",
+      "country": "South Korea",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        10,
+        5
+      ],
+      "months": [
+        3
+      ],
+      "url": "http://gimporun.com/",
+      "nextDate": null
+    },
+    {
+      "name": "MBN Naju Marathon",
+      "nameZh": null,
+      "city": "Naju",
+      "country": "South Korea",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        10,
+        5
+      ],
+      "months": [
+        10
+      ],
+      "url": "http://najumarathon.com/",
+      "nextDate": null
+    },
+    {
+      "name": "Wonju International Walking Festival",
+      "nameZh": null,
+      "city": "Wonju",
+      "country": "South Korea",
+      "sport": "walk",
+      "distancesKm": [
+        30,
+        20,
+        10,
+        5
+      ],
+      "months": [
+        10
+      ],
+      "url": "http://koreawalk.kr/",
+      "nextDate": null
+    },
+    {
+      "name": "Kokoda Challenge Sunshine Coast",
+      "nameZh": null,
+      "city": "Sunshine Coast (Kenilworth)",
+      "country": "Australia",
+      "sport": "hike",
+      "distancesKm": [
+        48,
+        30,
+        18
+      ],
+      "months": [
+        5
+      ],
+      "url": "https://www.kokodachallenge.com/sunshine-coast",
+      "nextDate": "2027-05-15"
+    },
+    {
+      "name": "Coastrek Mornington Peninsula",
+      "nameZh": null,
+      "city": "Mornington Peninsula",
+      "country": "Australia",
+      "sport": "hike",
+      "distancesKm": [
+        50,
+        30,
+        20
+      ],
+      "months": [
+        5
+      ],
+      "url": "https://www.coastrek.com.au/events-mornington-peninsula-vic",
+      "nextDate": "2027-05-21"
+    },
+    {
+      "name": "Coastrek Fleurieu Peninsula",
+      "nameZh": null,
+      "city": "Fleurieu Peninsula (Parsons Beach–Goolwa)",
+      "country": "Australia",
+      "sport": "hike",
+      "distancesKm": [
+        50,
+        30,
+        20
+      ],
+      "months": [
+        9
+      ],
+      "url": "https://www.coastrek.com.au/events-fleurieu-peninsula-sa",
+      "nextDate": null
+    },
+    {
+      "name": "Coastrek Margaret River",
+      "nameZh": null,
+      "city": "Margaret River (Yallingup–Dunsborough)",
+      "country": "Australia",
+      "sport": "hike",
+      "distancesKm": [
+        35,
+        20
+      ],
+      "months": [
+        10
+      ],
+      "url": "https://www.coastrek.com.au/events-margaret-river-wa",
+      "nextDate": null
+    },
+    {
+      "name": "Coastrek South Coast NSW",
+      "nameZh": null,
+      "city": "Batemans Bay",
+      "country": "Australia",
+      "sport": "hike",
+      "distancesKm": [
+        30,
+        20
+      ],
+      "months": [
+        8
+      ],
+      "url": "https://www.coastrek.com.au/events-south-coast-nsw",
+      "nextDate": null
+    },
+    {
+      "name": "Mader Port to Pub with Hotel Rottnest",
+      "nameZh": null,
+      "city": "Perth (Fremantle–Rottnest Island)",
+      "country": "Australia",
+      "sport": "swim",
+      "distancesKm": [
+        25,
+        19.7
+      ],
+      "months": [
+        3
+      ],
+      "url": "https://porttopub.com.au/",
+      "nextDate": "2027-03-20"
+    },
+    {
+      "name": "Williamstown Open Water Swim (WOW)",
+      "nameZh": null,
+      "city": "Melbourne (Williamstown)",
+      "country": "Australia",
+      "sport": "swim",
+      "distancesKm": [
+        5,
+        2.5,
+        1.2
+      ],
+      "months": [
+        2
+      ],
+      "url": "https://raceroster.com/events/2027/166019/williamstown-open-water-swim",
+      "nextDate": "2027-02-28"
+    },
+    {
+      "name": "Kieser Great Bayside Swim",
+      "nameZh": null,
+      "city": "Melbourne (Middle Brighton)",
+      "country": "Australia",
+      "sport": "swim",
+      "distancesKm": [
+        2.5,
+        1.4,
+        0.65
+      ],
+      "months": [
+        1
+      ],
+      "url": "https://raceroster.com/events/2027/139535/kieser-great-bayside-swim-2027",
+      "nextDate": "2027-01-23"
+    },
+    {
+      "name": "Sydney 10",
+      "nameZh": null,
+      "city": "Sydney (Sydney Olympic Park)",
+      "country": "Australia",
+      "sport": "run",
+      "distancesKm": [
+        10,
+        5
+      ],
+      "months": [
+        5
+      ],
+      "url": "https://www.sydneyolympicpark.com.au/things-to-see-and-do/sydney-10",
+      "nextDate": null
+    },
+    {
+      "name": "Rotorua Walking Festival",
+      "nameZh": null,
+      "city": "Rotorua",
+      "country": "New Zealand",
+      "sport": "walk",
+      "distancesKm": [
+        42,
+        30,
+        21,
+        20,
+        10
+      ],
+      "months": [
+        3
+      ],
+      "url": "https://www.rotoruawalkingfestival.org.nz/",
+      "nextDate": "2027-03-13"
+    },
+    {
+      "name": "Southern Lakes Half Marathon",
+      "nameZh": null,
+      "city": "Wānaka",
+      "country": "New Zealand",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10
+      ],
+      "months": [
+        5
+      ],
+      "url": "https://www.highlandevents.co.nz/",
+      "nextDate": "2027-05-01"
+    },
+    {
+      "name": "Cromwell Half Marathon",
+      "nameZh": null,
+      "city": "Cromwell",
+      "country": "New Zealand",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10
+      ],
+      "months": [
+        10
+      ],
+      "url": "https://www.highlandevents.co.nz/",
+      "nextDate": "2027-10-16"
+    },
+    {
+      "name": "Hamilton Half Marathon",
+      "nameZh": null,
+      "city": "Hamilton",
+      "country": "New Zealand",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10,
+        5
+      ],
+      "months": [
+        3
+      ],
+      "url": "https://www.hamiltonhalfmarathon.co.nz/",
+      "nextDate": "2027-03-14"
+    },
+    {
+      "name": "Pink Ribbon Walk Auckland",
+      "nameZh": null,
+      "city": "Auckland",
+      "country": "New Zealand",
+      "sport": "walk",
+      "distancesKm": [
+        10,
+        5
+      ],
+      "months": [
+        10
+      ],
+      "url": "https://fundraise.bcf.org.nz/event/pinkribbonwalk",
+      "nextDate": "2027-10-10"
+    },
+    {
+      "name": "Pink Ribbon Walk Christchurch",
+      "nameZh": null,
+      "city": "Christchurch",
+      "country": "New Zealand",
+      "sport": "walk",
+      "distancesKm": [
+        10,
+        5
+      ],
+      "months": [
+        10
+      ],
+      "url": "https://fundraise.bcf.org.nz/event/pinkribbonwalk",
+      "nextDate": "2027-10-03"
+    },
+    {
+      "name": "Waitoa Mount Festival Half Marathon",
+      "nameZh": null,
+      "city": "Mount Maunganui",
+      "country": "New Zealand",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10.5,
+        5
+      ],
+      "months": [
+        1
+      ],
+      "url": "https://mountfestival.kiwi/",
+      "nextDate": "2027-01-23"
+    },
+    {
+      "name": "Whangārei Half Marathon",
+      "nameZh": null,
+      "city": "Whangārei",
+      "country": "New Zealand",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        8.5
+      ],
+      "months": [
+        9
+      ],
+      "url": "https://sportnorthlandevents.co.nz/",
+      "nextDate": null
+    },
+    {
+      "name": "Hypothermic Half Marathon Edmonton",
+      "nameZh": null,
+      "city": "Edmonton",
+      "country": "Canada",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10,
+        5
+      ],
+      "months": [
+        1,
+        2
+      ],
+      "url": "https://raceroster.com/events/2027/125419/hypothermic-half-marathon-2027-edmonton-1",
+      "nextDate": "2027-01-31"
+    },
+    {
+      "name": "Hypothermic Half Marathon Winnipeg",
+      "nameZh": null,
+      "city": "Winnipeg",
+      "country": "Canada",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10,
+        5
+      ],
+      "months": [
+        2
+      ],
+      "url": "https://raceroster.com/events/2027/130387/hypothermic-half-marathon-2027-winnipeg",
+      "nextDate": "2027-02-07"
+    },
+    {
+      "name": "Hypothermic Half Marathon Kelowna",
+      "nameZh": null,
+      "city": "Kelowna",
+      "country": "Canada",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10,
+        5
+      ],
+      "months": [
+        2
+      ],
+      "url": "https://raceroster.com/events/2027/130392/hypothermic-half-marathon-2027-kelowna",
+      "nextDate": "2027-02-06"
+    },
+    {
+      "name": "Hypothermic Half Marathon Vancouver",
+      "nameZh": null,
+      "city": "Vancouver",
+      "country": "Canada",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10,
+        5
+      ],
+      "months": [
+        2
+      ],
+      "url": "https://raceroster.com/events/2027/130391/hypothermic-half-marathon-2027-vancouver",
+      "nextDate": "2027-02-13"
+    },
+    {
+      "name": "Hypothermic Half Marathon Halifax",
+      "nameZh": null,
+      "city": "Halifax",
+      "country": "Canada",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10
+      ],
+      "months": [
+        2
+      ],
+      "url": "https://raceroster.com/events/2027/130390/hypothermic-half-marathon-2027-halifax",
+      "nextDate": "2027-02-14"
+    },
+    {
+      "name": "Hypothermic Half Marathon Calgary",
+      "nameZh": null,
+      "city": "Calgary",
+      "country": "Canada",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10
+      ],
+      "months": [
+        2
+      ],
+      "url": "https://raceroster.com/events/2027/130385/hypothermic-half-marathon-2027-calgary",
+      "nextDate": "2027-02-28"
+    },
+    {
+      "name": "Enbridge Tour Alberta for Cancer",
+      "nameZh": null,
+      "city": "Strathmore",
+      "country": "Canada",
+      "sport": "bike",
+      "distancesKm": [
+        150,
+        100,
+        65
+      ],
+      "months": [
+        7
+      ],
+      "url": "https://www.touralberta.ca/",
+      "nextDate": "2027-07-24"
+    },
+    {
+      "name": "MNP Gran Fondo Jasper",
+      "nameZh": null,
+      "city": "Jasper",
+      "country": "Canada",
+      "sport": "bike",
+      "distancesKm": [
+        165,
+        100,
+        65
+      ],
+      "months": [
+        6
+      ],
+      "url": "http://www.granfondo-jasper.ca/",
+      "nextDate": "2027-06-05"
+    },
+    {
+      "name": "Valley GranFondo",
+      "nameZh": null,
+      "city": "Langley",
+      "country": "Canada",
+      "sport": "bike",
+      "distancesKm": [
+        125,
+        85,
+        50,
+        20
+      ],
+      "months": [
+        6
+      ],
+      "url": "https://raceroster.com/events/2027/141072/2027-valley-granfondo",
+      "nextDate": "2027-06-06"
+    },
+    {
+      "name": "Oak Bay Half Marathon & 10K",
+      "nameZh": null,
+      "city": "Victoria",
+      "country": "Canada",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10
+      ],
+      "months": [
+        5
+      ],
+      "url": "https://raceroster.com/events/2027/139904/oak-bay-half-marathon-relay-10k-and-kids-run",
+      "nextDate": "2027-05-30"
+    },
+    {
+      "name": "Stampede Road Race",
+      "nameZh": null,
+      "city": "Calgary",
+      "country": "Canada",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10,
+        5
+      ],
+      "months": [
+        7
+      ],
+      "url": "https://raceroster.com/events/2027/139322/stampede-road-race",
+      "nextDate": "2027-07-11"
+    },
+    {
+      "name": "Waterloo 10 KM Classic",
+      "nameZh": null,
+      "city": "Waterloo",
+      "country": "Canada",
+      "sport": "run",
+      "distancesKm": [
+        10,
+        5
+      ],
+      "months": [
+        6
+      ],
+      "url": "https://raceroster.com/events/2027/139397/50th-annual-waterloo-10-km-classic",
+      "nextDate": "2027-06-20"
+    },
+    {
+      "name": "Johnny Miles Running Event",
+      "nameZh": null,
+      "city": "New Glasgow",
+      "country": "Canada",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10,
+        5
+      ],
+      "months": [
+        6
+      ],
+      "url": "https://johnnymilesevents.com/",
+      "nextDate": null
+    },
+    {
+      "name": "Nova Scotia Marathon",
+      "nameZh": null,
+      "city": "Barrington Passage",
+      "country": "Canada",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        10,
+        6
+      ],
+      "months": [
+        7
+      ],
+      "url": "https://raceroster.com/events/2026/108605/55th-annual-nova-scotia-marathon",
+      "nextDate": null
+    },
+    {
+      "name": "Harriers Pioneer 8K",
+      "nameZh": null,
+      "city": "Victoria",
+      "country": "Canada",
+      "sport": "run",
+      "distancesKm": [
+        8
+      ],
+      "months": [
+        1
+      ],
+      "url": "https://www.islandseries.org/",
+      "nextDate": "2027-01-10"
+    },
+    {
+      "name": "Cobble Hill 10K",
+      "nameZh": null,
+      "city": "Cobble Hill",
+      "country": "Canada",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        1
+      ],
+      "url": "https://www.islandseries.org/",
+      "nextDate": "2027-01-24"
+    },
+    {
+      "name": "Hatley Castle 8K",
+      "nameZh": null,
+      "city": "Colwood",
+      "country": "Canada",
+      "sport": "run",
+      "distancesKm": [
+        8
+      ],
+      "months": [
+        2
+      ],
+      "url": "https://www.islandseries.org/",
+      "nextDate": "2027-02-07"
+    },
+    {
+      "name": "Bastion 12K",
+      "nameZh": null,
+      "city": "Nanaimo",
+      "country": "Canada",
+      "sport": "run",
+      "distancesKm": [
+        12
+      ],
+      "months": [
+        2
+      ],
+      "url": "https://www.islandseries.org/",
+      "nextDate": "2027-02-21"
+    },
+    {
+      "name": "Westcoast Sooke 10K",
+      "nameZh": null,
+      "city": "Sooke",
+      "country": "Canada",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        3
+      ],
+      "url": "https://www.islandseries.org/",
+      "nextDate": "2027-03-07"
+    },
+    {
+      "name": "Comox Valley RV Half Marathon",
+      "nameZh": null,
+      "city": "Courtenay",
+      "country": "Canada",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        3
+      ],
+      "url": "https://www.islandseries.org/",
+      "nextDate": "2027-03-21"
+    },
+    {
+      "name": "McLean Mill 10K",
+      "nameZh": null,
+      "city": "Port Alberni",
+      "country": "Canada",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        4
+      ],
+      "url": "https://www.islandseries.org/",
+      "nextDate": "2027-04-04"
+    },
+    {
+      "name": "Bazan Bay 5K",
+      "nameZh": null,
+      "city": "Saanichton",
+      "country": "Canada",
+      "sport": "run",
+      "distancesKm": [
+        5
+      ],
+      "months": [
+        4
+      ],
+      "url": "https://www.islandseries.org/",
+      "nextDate": "2027-04-11"
+    },
+    {
+      "name": "Running Lab Run",
+      "nameZh": null,
+      "city": "Singapore",
+      "country": "",
+      "sport": "run",
+      "distancesKm": [
+        10,
+        5
+      ],
+      "months": [
+        8
+      ],
+      "url": "https://runninglabrun.com/",
+      "nextDate": null
+    },
+    {
+      "name": "Run For Light",
+      "nameZh": null,
+      "city": "Singapore",
+      "country": "",
+      "sport": "run",
+      "distancesKm": [
+        10,
+        5
+      ],
+      "months": [
+        5
+      ],
+      "url": "https://www.runforlight.com/",
+      "nextDate": null
+    },
+    {
+      "name": "Walk for Our Children ft. RBC Race for the Kids",
+      "nameZh": null,
+      "city": "Singapore",
+      "country": "",
+      "sport": "walk",
+      "distancesKm": [
+        5,
+        2
+      ],
+      "months": [
+        8
+      ],
+      "url": "https://www.walkforourchildren.sg/",
+      "nextDate": null
+    },
+    {
+      "name": "Stride For Good",
+      "nameZh": null,
+      "city": "Singapore",
+      "country": "",
+      "sport": "walk",
+      "distancesKm": [
+        6,
+        3
+      ],
+      "months": [
+        10
+      ],
+      "url": "https://www.bcare.org.sg/sfg26",
+      "nextDate": null
+    },
+    {
+      "name": "Skechers Friendship Walk & Run",
+      "nameZh": null,
+      "city": "Singapore",
+      "country": "",
+      "sport": "run",
+      "distancesKm": [
+        10,
+        5
+      ],
+      "months": [
+        6
+      ],
+      "url": "https://www.activesgcircle.gov.sg/things-to-do/events/skechers-friendship-walk-2025-732557",
+      "nextDate": null
+    },
+    {
+      "name": "Great North 10k",
+      "nameZh": null,
+      "city": "Gateshead",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        7
+      ],
+      "url": "https://www.greatrun.org/",
+      "nextDate": "2027-07-04"
+    },
+    {
+      "name": "Belfast City Women's 10k",
+      "nameZh": null,
+      "city": "Belfast",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        6
+      ],
+      "url": "https://belfastcitymarathon.com/",
+      "nextDate": "2027-06-20"
+    },
+    {
+      "name": "Milton Keynes Marathon",
+      "nameZh": null,
+      "city": "Milton Keynes",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        5
+      ],
+      "months": [
+        5
+      ],
+      "url": "https://mkmarathon.eventrac.co.uk/e/mk-marathon-weekend-10010",
+      "nextDate": "2027-05-03"
+    },
+    {
+      "name": "Southampton Marathon",
+      "nameZh": null,
+      "city": "Southampton",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        10,
+        5
+      ],
+      "months": [
+        4
+      ],
+      "url": "https://www.southamptonmarathon.co.uk/",
+      "nextDate": "2027-04-11"
+    },
+    {
+      "name": "Marathon Eryri (Snowdonia Marathon)",
+      "nameZh": null,
+      "city": "Llanberis",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        42.195
+      ],
+      "months": [
+        10
+      ],
+      "url": "https://www.marathoneryri.com/",
+      "nextDate": "2027-10-30"
+    },
+    {
+      "name": "Robin Hood Half Marathon",
+      "nameZh": null,
+      "city": "Nottingham",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        9
+      ],
+      "url": "https://www.robinhoodhalfmarathon.co.uk/pages/robin-hood-half-marathon",
+      "nextDate": "2027-09-26"
+    },
+    {
+      "name": "Swansea Half Marathon",
+      "nameZh": null,
+      "city": "Swansea",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        3
+      ],
+      "url": "https://www.swanseahalfmarathon.co.uk/",
+      "nextDate": "2027-03-21"
+    },
+    {
+      "name": "Great Eastern Run",
+      "nameZh": null,
+      "city": "Peterborough",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        10
+      ],
+      "url": "https://www.greateastern.run/",
+      "nextDate": "2027-10-10"
+    },
+    {
+      "name": "Hastings Half Marathon",
+      "nameZh": null,
+      "city": "Hastings",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        3
+      ],
+      "url": "https://www.hastings-half.co.uk/",
+      "nextDate": "2027-03-21"
+    },
+    {
+      "name": "Inverness Half Marathon",
+      "nameZh": null,
+      "city": "Inverness",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        5
+      ],
+      "months": [
+        3
+      ],
+      "url": "https://caledoniangroupevents.co.uk/inverness-half-marathon",
+      "nextDate": "2027-03-14"
+    },
+    {
+      "name": "Women's 10K Glasgow",
+      "nameZh": null,
+      "city": "Glasgow",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        6
+      ],
+      "url": "https://www.womens10k.co.uk/",
+      "nextDate": "2027-06-20"
+    },
+    {
+      "name": "Women's 10K Edinburgh",
+      "nameZh": null,
+      "city": "Edinburgh",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        9
+      ],
+      "url": "https://www.womens10k.co.uk/",
+      "nextDate": "2027-09-19"
+    },
+    {
+      "name": "Sheffield Half Marathon",
+      "nameZh": null,
+      "city": "Sheffield",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        4
+      ],
+      "url": "https://www.runforall.com/events/half-marathon/sheffield-half-marathon/",
+      "nextDate": "2027-04-04"
+    },
+    {
+      "name": "Coventry Half Marathon",
+      "nameZh": null,
+      "city": "Coventry",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        4
+      ],
+      "url": "https://www.runforall.com/events/half-marathon/coventry-half-marathon/",
+      "nextDate": "2027-04-11"
+    },
+    {
+      "name": "Ipswich Half Marathon",
+      "nameZh": null,
+      "city": "Ipswich",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        9
+      ],
+      "url": "https://www.runforall.com/events/half-marathon/ipswich-half-marathon/",
+      "nextDate": "2027-09-26"
+    },
+    {
+      "name": "Lincoln Half Marathon",
+      "nameZh": null,
+      "city": "Lincoln",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        10
+      ],
+      "url": "https://www.runforall.com/events/half-marathon/lincoln-half-marathon/",
+      "nextDate": "2027-10-03"
+    },
+    {
+      "name": "Leeds Abbey Dash",
+      "nameZh": null,
+      "city": "Leeds",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        11
+      ],
+      "url": "https://www.runforall.com/events/10k/abbey-dash/",
+      "nextDate": "2027-11-28"
+    },
+    {
+      "name": "City of Lincoln 10K",
+      "nameZh": null,
+      "city": "Lincoln",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        4
+      ],
+      "url": "https://www.runforall.com/events/10k/city-of-lincoln-10k/",
+      "nextDate": "2027-04-04"
+    },
+    {
+      "name": "York 10K",
+      "nameZh": null,
+      "city": "York",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        8
+      ],
+      "url": "https://www.runforall.com/events/10k/york-10k/",
+      "nextDate": "2027-08-01"
+    },
+    {
+      "name": "Sheffield 10K",
+      "nameZh": null,
+      "city": "Sheffield",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        9
+      ],
+      "url": "https://www.runforall.com/events/10k/sheffield-10k/",
+      "nextDate": "2027-09-26"
+    },
+    {
+      "name": "Leeds 10K",
+      "nameZh": null,
+      "city": "Leeds",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        6
+      ],
+      "url": "https://www.runforall.com/events/10k/leeds-10k/",
+      "nextDate": "2027-06-13"
+    },
+    {
+      "name": "Nottingham 10K",
+      "nameZh": null,
+      "city": "Nottingham",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        5
+      ],
+      "url": "https://www.runforall.com/events/10k/nottingham-10k/",
+      "nextDate": "2027-05-23"
+    },
+    {
+      "name": "GEAR 10K",
+      "nameZh": null,
+      "city": "King's Lynn",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        5
+      ],
+      "url": "https://www.runforall.com/events/10k/gear-10k/",
+      "nextDate": "2027-05-02"
+    },
+    {
+      "name": "Leicester 10K",
+      "nameZh": null,
+      "city": "Leicester",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        2
+      ],
+      "url": "https://www.runforall.com/events/10k/leicester-10k/",
+      "nextDate": "2027-02-07"
+    },
+    {
+      "name": "Bradford 10K",
+      "nameZh": null,
+      "city": "Bradford",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        2
+      ],
+      "url": "https://www.runforall.com/events/10k/bradford-10k/",
+      "nextDate": "2027-02-28"
+    },
+    {
+      "name": "RunThrough Newcastle Gateshead Marathon",
+      "nameZh": null,
+      "city": "Gateshead",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        10
+      ],
+      "months": [
+        5
+      ],
+      "url": "https://www.runthrough.co.uk/event/newcastle-gateshead-marathon-half-marathon-10k-may-2027",
+      "nextDate": "2027-05-02"
+    },
+    {
+      "name": "Shakespeare Marathon & Half Marathon",
+      "nameZh": null,
+      "city": "Stratford-upon-Avon",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975
+      ],
+      "months": [
+        4
+      ],
+      "url": "https://www.runthrough.co.uk/event/shakespeare-marathon-half-marathon-april-2027",
+      "nextDate": "2027-04-25"
+    },
+    {
+      "name": "Middlesbrough Half Marathon",
+      "nameZh": null,
+      "city": "Middlesbrough",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        3
+      ],
+      "url": "https://www.runthrough.co.uk/event/middlesbrough-half-marathon-presented-by-science-in-sport-march-2027",
+      "nextDate": "2027-03-07"
+    },
+    {
+      "name": "Media City Half Marathon",
+      "nameZh": null,
+      "city": "Salford",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        2
+      ],
+      "url": "https://www.runthrough.co.uk/event/media-city-half-marathon-february-2027",
+      "nextDate": "2027-02-21"
+    },
+    {
+      "name": "Leicestershire Half Marathon",
+      "nameZh": null,
+      "city": "Loughborough",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        2
+      ],
+      "url": "https://www.runthrough.co.uk/event/leicestershire-half-marathon-february-2027",
+      "nextDate": "2027-02-28"
+    },
+    {
+      "name": "Warwick Half Marathon",
+      "nameZh": null,
+      "city": "Warwick",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        1
+      ],
+      "url": "https://www.runthrough.co.uk/event/warwick-half-marathon-january-2027",
+      "nextDate": "2027-01-31"
+    },
+    {
+      "name": "Dartford Half Marathon",
+      "nameZh": null,
+      "city": "Dartford",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10
+      ],
+      "months": [
+        2
+      ],
+      "url": "https://www.runthrough.co.uk/event/dartford-half-marathon-february-2027",
+      "nextDate": "2027-02-21"
+    },
+    {
+      "name": "Surrey Half Marathon",
+      "nameZh": null,
+      "city": "Woking",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        5
+      ],
+      "months": [
+        3
+      ],
+      "url": "https://www.runthrough.co.uk/event/surrey-half-marathon-march-2027",
+      "nextDate": "2027-03-21"
+    },
+    {
+      "name": "Kettering Half Marathon",
+      "nameZh": null,
+      "city": "Kettering",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        5
+      ],
+      "months": [
+        3
+      ],
+      "url": "https://www.runthrough.co.uk/event/kettering-half-marathon-5k-march-2027",
+      "nextDate": "2027-03-14"
+    },
+    {
+      "name": "North Lincolnshire Half Marathon & 10K",
+      "nameZh": null,
+      "city": "Scunthorpe",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10
+      ],
+      "months": [
+        3
+      ],
+      "url": "https://www.runthrough.co.uk/event/north-lincolnshire-half-marathon-10k-march-2027",
+      "nextDate": "2027-03-07"
+    },
+    {
+      "name": "Cheshire Spring Half Marathon",
+      "nameZh": null,
+      "city": "Knutsford",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        3
+      ],
+      "url": "https://www.runthrough.co.uk/event/cheshire-spring-half-marathon-march-2027",
+      "nextDate": "2027-03-21"
+    },
+    {
+      "name": "Cheshire Autumn Half Marathon",
+      "nameZh": null,
+      "city": "Macclesfield",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        9
+      ],
+      "url": "https://www.runthrough.co.uk/event/cheshire-autumn-half-marathon-september-2027",
+      "nextDate": "2027-09-12"
+    },
+    {
+      "name": "Nantwich 10K",
+      "nameZh": null,
+      "city": "Nantwich",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        3
+      ],
+      "url": "https://www.runthrough.co.uk/event/hsw-solicitors-nantwich-10k-march-2027",
+      "nextDate": "2027-03-14"
+    },
+    {
+      "name": "Wolverhampton 10K",
+      "nameZh": null,
+      "city": "Wolverhampton",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        2
+      ],
+      "url": "https://www.runthrough.co.uk/event/wolverhampton-10k-february-2027",
+      "nextDate": "2027-02-07"
+    },
+    {
+      "name": "Newcastle 10K (Quayside)",
+      "nameZh": null,
+      "city": "Newcastle upon Tyne",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        1
+      ],
+      "url": "https://www.runthrough.co.uk/event/newcastle-10k-january-2027",
+      "nextDate": "2027-01-23"
+    },
+    {
+      "name": "RunThrough Leeds Running Festival (Roundhay Park)",
+      "nameZh": null,
+      "city": "Leeds",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10,
+        5
+      ],
+      "months": [
+        3,
+        5,
+        8
+      ],
+      "url": "https://www.runthrough.co.uk/event/leeds-running-festival-march-2027",
+      "nextDate": "2027-03-28"
+    },
+    {
+      "name": "RunThrough Birmingham Running Festival (Sutton Park)",
+      "nameZh": null,
+      "city": "Birmingham",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10,
+        5
+      ],
+      "months": [
+        2,
+        5,
+        7,
+        9,
+        12
+      ],
+      "url": "https://www.runthrough.co.uk/event/birmingham-running-festival-december-2026",
+      "nextDate": "2026-12-20"
+    },
+    {
+      "name": "RunThrough Southampton Running Festival (Southampton Common)",
+      "nameZh": null,
+      "city": "Southampton",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10,
+        5
+      ],
+      "months": [
+        5,
+        8
+      ],
+      "url": "https://www.runthrough.co.uk/event/southampton-running-festival-may-2027",
+      "nextDate": "2027-05-30"
+    },
+    {
+      "name": "RunThrough Run Aintree",
+      "nameZh": null,
+      "city": "Liverpool",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10,
+        5
+      ],
+      "months": [
+        1,
+        5,
+        7,
+        10,
+        12
+      ],
+      "url": "https://www.runthrough.co.uk/event/run-aintree-half-marathon-10k-5k-december-2026",
+      "nextDate": "2026-12-13"
+    },
+    {
+      "name": "RunThrough Edinburgh Running Festival (Holyrood Park)",
+      "nameZh": null,
+      "city": "Edinburgh",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10,
+        5
+      ],
+      "months": [
+        8
+      ],
+      "url": "https://www.runthrough.co.uk/event/edinburgh-running-festival-august-2027",
+      "nextDate": "2027-08-01"
+    },
+    {
+      "name": "RunThrough Nottingham Running Festival",
+      "nameZh": null,
+      "city": "Nottingham",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10,
+        5
+      ],
+      "months": [
+        8,
+        11
+      ],
+      "url": "https://www.runthrough.co.uk/event/nottingham-running-festival-august-2027",
+      "nextDate": "2027-08-29"
+    },
+    {
+      "name": "Hillsborough Castle Gardens Running Festival",
+      "nameZh": null,
+      "city": "Hillsborough",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10
+      ],
+      "months": [
+        7
+      ],
+      "url": "https://www.runthrough.co.uk/event/hillsborough-castle-gardens-running-festival-july-2027",
+      "nextDate": "2027-07-25"
+    },
+    {
+      "name": "Swindon Half Marathon",
+      "nameZh": null,
+      "city": "Swindon",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        9
+      ],
+      "url": "https://www.runthrough.co.uk/event/swindon-half-marathon-september-2027",
+      "nextDate": "2027-09-26"
+    },
+    {
+      "name": "Warrington Running Festival",
+      "nameZh": null,
+      "city": "Warrington",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10,
+        5
+      ],
+      "months": [
+        9
+      ],
+      "url": "https://www.runthrough.co.uk/event/warrington-running-festival-september-2027",
+      "nextDate": "2027-09-26"
+    },
+    {
+      "name": "Hertfordshire Half Marathon & 10K",
+      "nameZh": null,
+      "city": "Knebworth",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10
+      ],
+      "months": [
+        11
+      ],
+      "url": "https://www.runthrough.co.uk/event/hertfordshire-half-marathon-10k-november-2027",
+      "nextDate": "2027-11-07"
+    },
+    {
+      "name": "Run Gatwick Half Marathon",
+      "nameZh": null,
+      "city": "Crawley",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        5
+      ],
+      "months": [
+        11
+      ],
+      "url": "https://www.runthrough.co.uk/event/run-gatwick-half-marathon-5k-november-2027",
+      "nextDate": "2027-11-21"
+    },
+    {
+      "name": "Newport 10K",
+      "nameZh": null,
+      "city": "Newport",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        11
+      ],
+      "url": "https://www.runthrough.co.uk/event/newport-10k-november-2027",
+      "nextDate": "2027-11-28"
+    },
+    {
+      "name": "Everton 10K",
+      "nameZh": null,
+      "city": "Liverpool",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        10
+      ],
+      "url": "https://www.runthrough.co.uk/event/everton-10k-october-2027",
+      "nextDate": "2027-10-03"
+    },
+    {
+      "name": "Solihull Half Marathon",
+      "nameZh": null,
+      "city": "Solihull",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        5
+      ],
+      "months": [
+        8
+      ],
+      "url": "https://www.runthrough.co.uk/event/solihull-half-marathon-5k-august-2027",
+      "nextDate": "2027-08-08"
+    },
+    {
+      "name": "Newark Half Marathon",
+      "nameZh": null,
+      "city": "Newark-on-Trent",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        8
+      ],
+      "url": "https://www.runthrough.co.uk/event/newark-half-marathon-august-2027",
+      "nextDate": "2027-08-15"
+    },
+    {
+      "name": "Beverley Half Marathon",
+      "nameZh": null,
+      "city": "Beverley",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        8
+      ],
+      "url": "https://www.runthrough.co.uk/event/beverley-half-marathon-august-2027",
+      "nextDate": "2027-08-22"
+    },
+    {
+      "name": "Carlisle Half Marathon & 10K",
+      "nameZh": null,
+      "city": "Carlisle",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10,
+        5
+      ],
+      "months": [
+        7
+      ],
+      "url": "https://www.runthrough.co.uk/event/carlisle-half-marathon-10k-july-2027",
+      "nextDate": "2027-07-18"
+    },
+    {
+      "name": "Run Reigate",
+      "nameZh": null,
+      "city": "Reigate",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10,
+        5
+      ],
+      "months": [
+        9
+      ],
+      "url": "https://www.runthrough.co.uk/event/run-reigate-5k-10k-half-marathon-kids-race-september-2027",
+      "nextDate": "2027-09-19"
+    },
+    {
+      "name": "Brighton Ten",
+      "nameZh": null,
+      "city": "Hove",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        16.0934,
+        10
+      ],
+      "months": [
+        6
+      ],
+      "url": "https://www.runthrough.co.uk/event/brighton-ten-june-2027",
+      "nextDate": "2027-06-27"
+    },
+    {
+      "name": "Newcastle Half Marathon & 10K (Kingston Park)",
+      "nameZh": null,
+      "city": "Newcastle upon Tyne",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10
+      ],
+      "months": [
+        7
+      ],
+      "url": "https://www.runthrough.co.uk/event/newcastle-half-marathon-10k-july-2027",
+      "nextDate": "2027-07-11"
+    },
+    {
+      "name": "Peterborough Running Festival (Nene Park)",
+      "nameZh": null,
+      "city": "Peterborough",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10,
+        5
+      ],
+      "months": [
+        6
+      ],
+      "url": "https://www.runthrough.co.uk/event/peterborough-running-festival-june-2027",
+      "nextDate": "2027-06-27"
+    },
+    {
+      "name": "Cheltenham Running Festival",
+      "nameZh": null,
+      "city": "Cheltenham",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10,
+        5
+      ],
+      "months": [
+        6
+      ],
+      "url": "https://www.runthrough.co.uk/event/cheltenham-running-festival-june-2027",
+      "nextDate": "2027-06-20"
+    },
+    {
+      "name": "East Yorkshire Half Marathon & 10K",
+      "nameZh": null,
+      "city": "Hull",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10
+      ],
+      "months": [
+        6
+      ],
+      "url": "https://www.runthrough.co.uk/event/east-yorkshire-half-marathon-10k-june-2027",
+      "nextDate": "2027-06-20"
+    },
+    {
+      "name": "Run Redditch Half Marathon & 10K",
+      "nameZh": null,
+      "city": "Redditch",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10
+      ],
+      "months": [
+        6
+      ],
+      "url": "https://www.runthrough.co.uk/event/run-redditch-half-marathon-10k-june-2027",
+      "nextDate": "2027-06-06"
+    },
+    {
+      "name": "Jubilee Bridge Half Marathon & 10K",
+      "nameZh": null,
+      "city": "Runcorn",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10
+      ],
+      "months": [
+        6
+      ],
+      "url": "https://www.runthrough.co.uk/event/jubilee-bridge-half-marathon-10k-june-2027",
+      "nextDate": "2027-06-06"
+    },
+    {
+      "name": "Newmarket Half Marathon",
+      "nameZh": null,
+      "city": "Newmarket",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        5
+      ],
+      "url": "https://www.runthrough.co.uk/event/newmarket-half-marathon-may-2027",
+      "nextDate": "2027-05-23"
+    },
+    {
+      "name": "Holkham Half Marathon & 10K",
+      "nameZh": null,
+      "city": "Holkham",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10
+      ],
+      "months": [
+        5
+      ],
+      "url": "https://www.runthrough.co.uk/event/holkham-half-marathon-10k-may-2027",
+      "nextDate": "2027-05-16"
+    },
+    {
+      "name": "RunTatton Half Marathon",
+      "nameZh": null,
+      "city": "Knutsford",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975
+      ],
+      "months": [
+        11
+      ],
+      "url": "https://www.runthrough.co.uk/event/runtatton-half-marathon-november-2027",
+      "nextDate": "2027-11-07"
+    },
+    {
+      "name": "Run Dorney Lake",
+      "nameZh": null,
+      "city": "Dorney",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10,
+        5
+      ],
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        12
+      ],
+      "url": "https://www.runthrough.co.uk/event/run-dorney-lake-half-marathon-10k-5k-december-2026",
+      "nextDate": "2026-12-12"
+    },
+    {
+      "name": "Carsington Water Half Marathon & 10K",
+      "nameZh": null,
+      "city": "Carsington",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10
+      ],
+      "months": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12
+      ],
+      "url": "https://www.runthrough.co.uk/event/carsington-water-half-marathon-10k-december-2026",
+      "nextDate": "2026-12-05"
+    },
+    {
+      "name": "Stockport 10K",
+      "nameZh": null,
+      "city": "Stockport",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        7
+      ],
+      "url": "https://www.runthrough.co.uk/event/stockport-10k-july-2027",
+      "nextDate": "2027-07-18"
+    },
+    {
+      "name": "Altrincham 10K",
+      "nameZh": null,
+      "city": "Altrincham",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        9
+      ],
+      "url": "https://www.runthrough.co.uk/event/altrincham-10k-2027",
+      "nextDate": "2027-09-05"
+    },
+    {
+      "name": "Crewe 10K",
+      "nameZh": null,
+      "city": "Crewe",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        10
+      ],
+      "url": "https://www.runthrough.co.uk/event/crewe-10k-october-2027",
+      "nextDate": "2027-10-24"
+    },
+    {
+      "name": "West Cheshire Ten",
+      "nameZh": null,
+      "city": "Chester",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        16.0934,
+        10
+      ],
+      "months": [
+        7
+      ],
+      "url": "https://www.runthrough.co.uk/event/west-cheshire-ten-july-2027",
+      "nextDate": "2027-07-25"
+    },
+    {
+      "name": "Southport Seaside 10K",
+      "nameZh": null,
+      "city": "Southport",
+      "country": "United Kingdom",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        8
+      ],
+      "url": "https://www.runthrough.co.uk/event/southport-seaside-10k-august-2027",
+      "nextDate": "2027-08-01"
+    },
+    {
+      "name": "Shine Night Walk Birmingham",
+      "nameZh": null,
+      "city": "Birmingham",
+      "country": "United Kingdom",
+      "sport": "walk",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        9
+      ],
+      "url": "https://www.cancerresearchuk.org/get-involved/find-an-event/charity-walks-treks-and-hikes/shine-night-walk/birmingham",
+      "nextDate": "2027-09-03"
+    },
+    {
+      "name": "Shine Night Walk Liverpool",
+      "nameZh": null,
+      "city": "Liverpool",
+      "country": "United Kingdom",
+      "sport": "walk",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        9
+      ],
+      "url": "https://www.cancerresearchuk.org/get-involved/find-an-event/charity-walks-treks-and-hikes/shine-night-walk/liverpool",
+      "nextDate": "2027-09-03"
+    },
+    {
+      "name": "Shine Night Walk Nottingham",
+      "nameZh": null,
+      "city": "Nottingham",
+      "country": "United Kingdom",
+      "sport": "walk",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        9
+      ],
+      "url": "https://www.cancerresearchuk.org/get-involved/find-an-event/charity-walks-treks-and-hikes/shine-night-walk/nottingham",
+      "nextDate": "2027-09-10"
+    },
+    {
+      "name": "Shine Night Walk Cardiff",
+      "nameZh": null,
+      "city": "Cardiff",
+      "country": "United Kingdom",
+      "sport": "walk",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        9
+      ],
+      "url": "https://www.cancerresearchuk.org/get-involved/find-an-event/charity-walks-treks-and-hikes/shine-night-walk/cardiff",
+      "nextDate": "2027-09-24"
+    },
+    {
+      "name": "Shine Night Walk York",
+      "nameZh": null,
+      "city": "York",
+      "country": "United Kingdom",
+      "sport": "walk",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        9
+      ],
+      "url": "https://www.cancerresearchuk.org/get-involved/find-an-event/charity-walks-treks-and-hikes/shine-night-walk/york",
+      "nextDate": "2027-09-25"
+    },
+    {
+      "name": "Shine Night Walk Leeds",
+      "nameZh": null,
+      "city": "Leeds",
+      "country": "United Kingdom",
+      "sport": "walk",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        10
+      ],
+      "url": "https://www.cancerresearchuk.org/get-involved/find-an-event/charity-walks-treks-and-hikes/shine-night-walk/leeds",
+      "nextDate": "2027-10-02"
+    },
+    {
+      "name": "Shine Night Walk Norwich",
+      "nameZh": null,
+      "city": "Norwich",
+      "country": "United Kingdom",
+      "sport": "walk",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        10
+      ],
+      "url": "https://www.cancerresearchuk.org/get-involved/find-an-event/charity-walks-treks-and-hikes/shine-night-walk/norwich",
+      "nextDate": "2027-10-02"
+    },
+    {
+      "name": "Shine Night Walk Newcastle & Gateshead",
+      "nameZh": null,
+      "city": "Newcastle upon Tyne",
+      "country": "United Kingdom",
+      "sport": "walk",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        10
+      ],
+      "url": "https://www.cancerresearchuk.org/get-involved/find-an-event/charity-walks-treks-and-hikes/shine-night-walk/newcastlegateshead",
+      "nextDate": "2027-10-08"
+    },
+    {
+      "name": "Shine Night Walk Bristol",
+      "nameZh": null,
+      "city": "Bristol",
+      "country": "United Kingdom",
+      "sport": "walk",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        10
+      ],
+      "url": "https://www.cancerresearchuk.org/get-involved/find-an-event/charity-walks-treks-and-hikes/shine-night-walk/bristol",
+      "nextDate": "2027-10-08"
+    },
+    {
+      "name": "Shine Night Walk Southampton",
+      "nameZh": null,
+      "city": "Southampton",
+      "country": "United Kingdom",
+      "sport": "walk",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        10
+      ],
+      "url": "https://www.cancerresearchuk.org/get-involved/find-an-event/charity-walks-treks-and-hikes/shine-night-walk/southampton",
+      "nextDate": "2027-10-15"
+    },
+    {
+      "name": "Shine Night Walk Leicester",
+      "nameZh": null,
+      "city": "Leicester",
+      "country": "United Kingdom",
+      "sport": "walk",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        10
+      ],
+      "url": "https://www.cancerresearchuk.org/get-involved/find-an-event/charity-walks-treks-and-hikes/shine-night-walk/leicester",
+      "nextDate": "2027-10-16"
+    },
+    {
+      "name": "Shine Night Walk Cambridge",
+      "nameZh": null,
+      "city": "Cambridge",
+      "country": "United Kingdom",
+      "sport": "walk",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        10
+      ],
+      "url": "https://www.cancerresearchuk.org/get-involved/find-an-event/charity-walks-treks-and-hikes/shine-night-walk/cambridge",
+      "nextDate": "2027-10-16"
+    },
+    {
+      "name": "Lake District Ultra Challenge",
+      "nameZh": null,
+      "city": "Ambleside",
+      "country": "United Kingdom",
+      "sport": "hike",
+      "distancesKm": [
+        100,
+        50,
+        25,
+        10
+      ],
+      "months": [
+        6
+      ],
+      "url": "https://www.ultrachallenge.com/lake-district-challenge/",
+      "nextDate": "2027-06-05"
+    },
+    {
+      "name": "North Yorks Ultra Challenge",
+      "nameZh": null,
+      "city": "Scarborough",
+      "country": "United Kingdom",
+      "sport": "hike",
+      "distancesKm": [
+        100,
+        50,
+        25,
+        16.1
+      ],
+      "months": [
+        6
+      ],
+      "url": "https://www.ultrachallenge.com/north-yorks-challenge/",
+      "nextDate": "2027-06-26"
+    },
+    {
+      "name": "Peak District Ultra Challenge",
+      "nameZh": null,
+      "city": "Bakewell",
+      "country": "United Kingdom",
+      "sport": "hike",
+      "distancesKm": [
+        100,
+        50,
+        25,
+        16.1
+      ],
+      "months": [
+        7
+      ],
+      "url": "https://www.ultrachallenge.com/peak-district-challenge/",
+      "nextDate": "2027-07-03"
+    },
+    {
+      "name": "Gower Peninsula Ultra Challenge",
+      "nameZh": null,
+      "city": "Penrice",
+      "country": "United Kingdom",
+      "sport": "hike",
+      "distancesKm": [
+        100,
+        50,
+        42.195,
+        25,
+        10
+      ],
+      "months": [
+        7
+      ],
+      "url": "https://www.ultrachallenge.com/gower-peninsula-challenge/",
+      "nextDate": "2027-07-17"
+    },
+    {
+      "name": "Bath 50 Ultra Challenge",
+      "nameZh": null,
+      "city": "Bath",
+      "country": "United Kingdom",
+      "sport": "hike",
+      "distancesKm": [
+        50,
+        25,
+        10
+      ],
+      "months": [
+        3
+      ],
+      "url": "https://www.ultrachallenge.com/bath-50-challenge/",
+      "nextDate": "2027-03-20"
+    },
+    {
+      "name": "Windsor 50 Ultra Challenge",
+      "nameZh": null,
+      "city": "Windsor",
+      "country": "United Kingdom",
+      "sport": "hike",
+      "distancesKm": [
+        50,
+        25,
+        10
+      ],
+      "months": [
+        4
+      ],
+      "url": "https://www.ultrachallenge.com/windsor-challenge/",
+      "nextDate": "2027-04-17"
+    },
+    {
+      "name": "South West Coast 50 Ultra Challenge",
+      "nameZh": null,
+      "city": "Dunster",
+      "country": "United Kingdom",
+      "sport": "hike",
+      "distancesKm": [
+        50,
+        25,
+        10
+      ],
+      "months": [
+        7
+      ],
+      "url": "https://www.ultrachallenge.com/sw-coast-50/",
+      "nextDate": "2027-07-24"
+    },
+    {
+      "name": "North Downs 50 Ultra Challenge",
+      "nameZh": null,
+      "city": "Guildford",
+      "country": "United Kingdom",
+      "sport": "hike",
+      "distancesKm": [
+        50,
+        25,
+        10
+      ],
+      "months": [
+        7
+      ],
+      "url": "https://www.ultrachallenge.com/north-downs-50/",
+      "nextDate": "2027-07-31"
+    },
+    {
+      "name": "Chiltern 50 Ultra Challenge",
+      "nameZh": null,
+      "city": "Henley-on-Thames",
+      "country": "United Kingdom",
+      "sport": "hike",
+      "distancesKm": [
+        50,
+        25,
+        10
+      ],
+      "months": [
+        9
+      ],
+      "url": "https://www.ultrachallenge.com/chiltern-50/",
+      "nextDate": "2027-09-25"
+    },
+    {
+      "name": "Kent Downs 50 Ultra Challenge",
+      "nameZh": null,
+      "city": "Maidstone",
+      "country": "United Kingdom",
+      "sport": "hike",
+      "distancesKm": [
+        50,
+        25,
+        10
+      ],
+      "months": [
+        10
+      ],
+      "url": "https://www.ultrachallenge.com/kent-downs-50-challenge/",
+      "nextDate": "2027-10-09"
+    },
+    {
+      "name": "London Summer Walk",
+      "nameZh": null,
+      "city": "London",
+      "country": "United Kingdom",
+      "sport": "walk",
+      "distancesKm": [
+        42.195,
+        25,
+        10
+      ],
+      "months": [
+        8
+      ],
+      "url": "https://www.ultrachallenge.com/london-summer-walk/",
+      "nextDate": "2027-08-21"
+    },
+    {
+      "name": "Thames Twilight 10 Walk",
+      "nameZh": null,
+      "city": "London",
+      "country": "United Kingdom",
+      "sport": "walk",
+      "distancesKm": [
+        16.0934,
+        10
+      ],
+      "months": [
+        9
+      ],
+      "url": "https://www.ultrachallenge.com/thames-moonlight-10/",
+      "nextDate": "2027-09-10"
+    },
+    {
+      "name": "London Halloween Walk",
+      "nameZh": null,
+      "city": "London",
+      "country": "United Kingdom",
+      "sport": "walk",
+      "distancesKm": [
+        25,
+        10
+      ],
+      "months": [
+        10
+      ],
+      "url": "https://www.ultrachallenge.com/halloween-walk/",
+      "nextDate": "2027-10-30"
+    },
+    {
+      "name": "Norfolk Coast Mighty Hike",
+      "nameZh": null,
+      "city": "Cromer",
+      "country": "United Kingdom",
+      "sport": "hike",
+      "distancesKm": [
+        42.195,
+        21.0975
+      ],
+      "months": [
+        5
+      ],
+      "url": "https://www.macmillan.org.uk/mighty-hikes/choose-a-hike/norfolk-coast-hike",
+      "nextDate": "2027-05-08"
+    },
+    {
+      "name": "Northumberland Coast Mighty Hike",
+      "nameZh": null,
+      "city": "Alnwick",
+      "country": "United Kingdom",
+      "sport": "hike",
+      "distancesKm": [
+        42.195,
+        21.0975
+      ],
+      "months": [
+        9
+      ],
+      "url": "https://www.macmillan.org.uk/mighty-hikes/choose-a-hike/northumberland-coast-hike",
+      "nextDate": "2027-09-04"
+    },
+    {
+      "name": "Rob Roy Mighty Hike",
+      "nameZh": null,
+      "city": "Callander",
+      "country": "United Kingdom",
+      "sport": "hike",
+      "distancesKm": [
+        42.195,
+        21.0975
+      ],
+      "months": [
+        8
+      ],
+      "url": "https://www.macmillan.org.uk/mighty-hikes/choose-a-hike/rob-roy-hike",
+      "nextDate": "2027-08-28"
+    },
+    {
+      "name": "Big Hike Trossachs",
+      "nameZh": null,
+      "city": "Callander",
+      "country": "United Kingdom",
+      "sport": "hike",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        10
+      ],
+      "months": [
+        5
+      ],
+      "url": "https://www.cancerresearchuk.org/get-involved/find-an-event/big-hike/big-hike-the-trossachs",
+      "nextDate": "2027-05-15"
+    },
+    {
+      "name": "Big Hike Brecon Beacons",
+      "nameZh": null,
+      "city": "Talybont-on-Usk",
+      "country": "United Kingdom",
+      "sport": "hike",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        10
+      ],
+      "months": [
+        6
+      ],
+      "url": "https://www.cancerresearchuk.org/get-involved/find-an-event/big-hike/big-hike-brecon-beacons",
+      "nextDate": "2027-06-05"
+    },
+    {
+      "name": "Big Hike Jurassic Coast",
+      "nameZh": null,
+      "city": "Corfe Castle",
+      "country": "United Kingdom",
+      "sport": "hike",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        10
+      ],
+      "months": [
+        6
+      ],
+      "url": "https://www.cancerresearchuk.org/get-involved/find-an-event/big-hike/big-hike-jurassic-coast",
+      "nextDate": "2027-06-19"
+    },
+    {
+      "name": "Big Hike Cotswolds",
+      "nameZh": null,
+      "city": "Moreton-in-Marsh",
+      "country": "United Kingdom",
+      "sport": "hike",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        10
+      ],
+      "months": [
+        7
+      ],
+      "url": "https://www.cancerresearchuk.org/get-involved/find-an-event/big-hike/big-hike-cotswolds",
+      "nextDate": "2027-07-10"
+    },
+    {
+      "name": "Big Hike Suffolk & Essex",
+      "nameZh": null,
+      "city": "Dedham Vale",
+      "country": "United Kingdom",
+      "sport": "hike",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        10
+      ],
+      "months": [
+        7
+      ],
+      "url": "https://www.cancerresearchuk.org/get-involved/find-an-event/big-hike/big-hike-suffolk-essex",
+      "nextDate": "2027-07-17"
+    },
+    {
+      "name": "Norwich 100",
+      "nameZh": null,
+      "city": "Norwich",
+      "country": "United Kingdom",
+      "sport": "bike",
+      "distancesKm": [
+        160.9,
+        90.1,
+        45.1
+      ],
+      "months": [
+        6
+      ],
+      "url": "https://www.bike-events.co.uk/",
+      "nextDate": "2027-06-06"
+    },
+    {
+      "name": "Henley Royal Regatta",
+      "nameZh": null,
+      "city": "Henley-on-Thames",
+      "country": "United Kingdom",
+      "sport": "row",
+      "distancesKm": [
+        2.112
+      ],
+      "months": [
+        6,
+        7
+      ],
+      "url": "https://www.hrr.co.uk/",
+      "nextDate": "2027-06-29"
+    },
+    {
+      "name": "Henley Women's Regatta",
+      "nameZh": null,
+      "city": "Henley-on-Thames",
+      "country": "United Kingdom",
+      "sport": "row",
+      "distancesKm": [
+        1.5
+      ],
+      "months": [
+        6
+      ],
+      "url": "https://hwr.org.uk/",
+      "nextDate": "2027-06-18"
+    },
+    {
+      "name": "Life Time Miami Marathon and Half",
+      "nameZh": null,
+      "city": "Miami",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        5
+      ],
+      "months": [
+        1,
+        2
+      ],
+      "url": "https://www.themiamimarathon.com/",
+      "nextDate": "2027-01-31"
+    },
+    {
+      "name": "Atlanta Marathon",
+      "nameZh": null,
+      "city": "Atlanta",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        5
+      ],
+      "months": [
+        3
+      ],
+      "url": "https://www.atlantatrackclub.org/atlanta-marathon-weekend",
+      "nextDate": "2027-03-07"
+    },
+    {
+      "name": "Crescent City Classic",
+      "nameZh": null,
+      "city": "New Orleans",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        3,
+        4
+      ],
+      "url": "https://www.ccc10k.com/",
+      "nextDate": "2027-03-27"
+    },
+    {
+      "name": "500 Festival Mini-Marathon",
+      "nameZh": null,
+      "city": "Indianapolis",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        5
+      ],
+      "months": [
+        5
+      ],
+      "url": "https://www.indymini.com/",
+      "nextDate": "2027-05-08"
+    },
+    {
+      "name": "Columbus Marathon & 1/2 Marathon",
+      "nameZh": null,
+      "city": "Columbus",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975
+      ],
+      "months": [
+        10
+      ],
+      "url": "https://www.columbusmarathon.com/",
+      "nextDate": "2027-10-16"
+    },
+    {
+      "name": "Richmond Marathon",
+      "nameZh": null,
+      "city": "Richmond",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        8
+      ],
+      "months": [
+        11
+      ],
+      "url": "https://www.richmondmarathon.org/",
+      "nextDate": "2027-11-13"
+    },
+    {
+      "name": "Flying Pig Marathon",
+      "nameZh": null,
+      "city": "Cincinnati",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        10,
+        5
+      ],
+      "months": [
+        5
+      ],
+      "url": "https://flyingpigmarathon.com/",
+      "nextDate": null
+    },
+    {
+      "name": "Seattle Marathon",
+      "nameZh": null,
+      "city": "Seattle",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975
+      ],
+      "months": [
+        11
+      ],
+      "url": "https://www.seattlemarathon.org/",
+      "nextDate": null
+    },
+    {
+      "name": "Baltimore Running Festival",
+      "nameZh": null,
+      "city": "Baltimore",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        10,
+        5
+      ],
+      "months": [
+        10
+      ],
+      "url": "https://www.thebaltimoremarathon.com/",
+      "nextDate": "2027-10-16"
+    },
+    {
+      "name": "Shamrock Marathon",
+      "nameZh": null,
+      "city": "Virginia Beach",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        8
+      ],
+      "months": [
+        3
+      ],
+      "url": "https://www.shamrockmarathon.com/",
+      "nextDate": null
+    },
+    {
+      "name": "Surf City Marathon",
+      "nameZh": null,
+      "city": "Huntington Beach",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975
+      ],
+      "months": [
+        2
+      ],
+      "url": "https://www.runsurfcity.com/",
+      "nextDate": "2027-02-07"
+    },
+    {
+      "name": "OC Marathon",
+      "nameZh": null,
+      "city": "Newport Beach",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        5
+      ],
+      "months": [
+        5
+      ],
+      "url": "https://www.ocmarathon.com/",
+      "nextDate": "2027-05-02"
+    },
+    {
+      "name": "Vermont City Marathon & Relay",
+      "nameZh": null,
+      "city": "Burlington",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        42.195
+      ],
+      "months": [
+        5
+      ],
+      "url": "https://www.runvermont.org/",
+      "nextDate": "2027-05-30"
+    },
+    {
+      "name": "San Francisco Marathon",
+      "nameZh": null,
+      "city": "San Francisco",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        5
+      ],
+      "months": [
+        7
+      ],
+      "url": "https://www.thesfmarathon.com/",
+      "nextDate": "2027-07-25"
+    },
+    {
+      "name": "Quad-City Times Bix 7",
+      "nameZh": null,
+      "city": "Davenport",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        11.2654
+      ],
+      "months": [
+        7
+      ],
+      "url": "https://www.bix7.com/",
+      "nextDate": "2027-07-24"
+    },
+    {
+      "name": "Shamrock Shuffle",
+      "nameZh": null,
+      "city": "Chicago",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        8
+      ],
+      "months": [
+        3
+      ],
+      "url": "https://www.shamrockshuffle.com/",
+      "nextDate": "2027-03-20"
+    },
+    {
+      "name": "Eugene Marathon",
+      "nameZh": null,
+      "city": "Eugene",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        5
+      ],
+      "months": [
+        4
+      ],
+      "url": "https://www.eugenemarathon.com/",
+      "nextDate": null
+    },
+    {
+      "name": "Cleveland Marathon",
+      "nameZh": null,
+      "city": "Cleveland",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        10,
+        5
+      ],
+      "months": [
+        5
+      ],
+      "url": "https://www.clevelandmarathon.com/",
+      "nextDate": "2027-05-15"
+    },
+    {
+      "name": "Lincoln Marathon & Half Marathon",
+      "nameZh": null,
+      "city": "Lincoln",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975
+      ],
+      "months": [
+        5
+      ],
+      "url": "https://www.lincolnmarathon.org/",
+      "nextDate": "2027-05-02"
+    },
+    {
+      "name": "Fargo Marathon",
+      "nameZh": null,
+      "city": "Fargo",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        10,
+        5
+      ],
+      "months": [
+        5
+      ],
+      "url": "https://www.fargomarathon.com/",
+      "nextDate": "2027-05-21"
+    },
+    {
+      "name": "Kansas City Marathon",
+      "nameZh": null,
+      "city": "Kansas City",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        10,
+        5
+      ],
+      "months": [
+        10
+      ],
+      "url": "https://sportkc.org/marathon",
+      "nextDate": "2027-10-30"
+    },
+    {
+      "name": "Hartford Marathon",
+      "nameZh": null,
+      "city": "Hartford",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975
+      ],
+      "months": [
+        10
+      ],
+      "url": "https://www.hartfordmarathon.com/",
+      "nextDate": null
+    },
+    {
+      "name": "Seagull Century",
+      "nameZh": null,
+      "city": "Salisbury, MD",
+      "country": "United States",
+      "sport": "bike",
+      "distancesKm": [
+        160.9,
+        101.4,
+        64.4
+      ],
+      "months": [
+        10
+      ],
+      "url": "https://www.seagullcentury.org/",
+      "nextDate": null
+    },
+    {
+      "name": "Solvang Century",
+      "nameZh": null,
+      "city": "Solvang, CA",
+      "country": "United States",
+      "sport": "bike",
+      "distancesKm": [
+        167.5,
+        111.4,
+        74.0
+      ],
+      "months": [
+        3
+      ],
+      "url": "https://planetultra.com/solvangcentury",
+      "nextDate": "2027-03-06"
+    },
+    {
+      "name": "Denver Colfax Marathon",
+      "nameZh": null,
+      "city": "Denver",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        16.0934,
+        5
+      ],
+      "months": [
+        5
+      ],
+      "url": "https://www.runcolfax.org/",
+      "nextDate": "2027-05-16"
+    },
+    {
+      "name": "Chicago Half Marathon",
+      "nameZh": null,
+      "city": "Chicago",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        5
+      ],
+      "months": [
+        9
+      ],
+      "url": "https://www.chicagohalfmarathon.com/",
+      "nextDate": "2027-09-26"
+    },
+    {
+      "name": "Wineglass Marathon",
+      "nameZh": null,
+      "city": "Corning, NY",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        8,
+        5
+      ],
+      "months": [
+        10
+      ],
+      "url": "https://www.wineglassmarathon.com/",
+      "nextDate": "2027-10-03"
+    },
+    {
+      "name": "Space Coast Marathon",
+      "nameZh": null,
+      "city": "Cocoa, FL",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975
+      ],
+      "months": [
+        11
+      ],
+      "url": "https://www.spacecoastmarathon.com/",
+      "nextDate": null
+    },
+    {
+      "name": "Mesa Marathon",
+      "nameZh": null,
+      "city": "Mesa, AZ",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        10
+      ],
+      "months": [
+        2
+      ],
+      "url": "https://www.mesamarathon.com/",
+      "nextDate": "2027-02-13"
+    },
+    {
+      "name": "Steamtown Marathon",
+      "nameZh": null,
+      "city": "Scranton",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        42.195
+      ],
+      "months": [
+        10
+      ],
+      "url": "https://www.steamtownmarathon.com/",
+      "nextDate": "2027-10-10"
+    },
+    {
+      "name": "Publix Gasparilla Distance Classic",
+      "nameZh": null,
+      "city": "Tampa",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        15,
+        8,
+        5
+      ],
+      "months": [
+        2
+      ],
+      "url": "https://www.rungasparilla.com/",
+      "nextDate": "2027-02-20"
+    },
+    {
+      "name": "Gate River Run",
+      "nameZh": null,
+      "city": "Jacksonville",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        15,
+        5
+      ],
+      "months": [
+        3
+      ],
+      "url": "https://gateriverrun15k.com/",
+      "nextDate": "2027-03-06"
+    },
+    {
+      "name": "Napa Valley Marathon",
+      "nameZh": null,
+      "city": "Napa",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        5
+      ],
+      "months": [
+        3
+      ],
+      "url": "https://www.napavalleymarathon.org/",
+      "nextDate": "2027-03-07"
+    },
+    {
+      "name": "BMW Dallas Marathon",
+      "nameZh": null,
+      "city": "Dallas",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        10,
+        5
+      ],
+      "months": [
+        12
+      ],
+      "url": "https://www.dallasmarathon.com/",
+      "nextDate": "2026-12-12"
+    },
+    {
+      "name": "Cowtown Marathon",
+      "nameZh": null,
+      "city": "Fort Worth",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        10,
+        5
+      ],
+      "months": [
+        2
+      ],
+      "url": "https://www.cowtownmarathon.org/",
+      "nextDate": "2027-02-27"
+    },
+    {
+      "name": "Boilermaker Road Race",
+      "nameZh": null,
+      "city": "Utica",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        15,
+        5
+      ],
+      "months": [
+        7
+      ],
+      "url": "https://www.boilermaker.com/",
+      "nextDate": "2027-07-11"
+    },
+    {
+      "name": "Army Ten-Miler",
+      "nameZh": null,
+      "city": "Washington",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        16.0934
+      ],
+      "months": [
+        10
+      ],
+      "url": "https://www.armytenmiler.com/",
+      "nextDate": null
+    },
+    {
+      "name": "St. Jude Memphis Marathon",
+      "nameZh": null,
+      "city": "Memphis",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975
+      ],
+      "months": [
+        12
+      ],
+      "url": "https://www.stjude.org/get-involved/fitness-fundraisers/memphis-marathon.html",
+      "nextDate": "2026-12-05"
+    },
+    {
+      "name": "Kentucky Derby Festival Marathon & miniMarathon",
+      "nameZh": null,
+      "city": "Louisville",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975
+      ],
+      "months": [
+        4
+      ],
+      "url": "https://www.derbyfestivalmarathon.com/",
+      "nextDate": "2027-04-24"
+    },
+    {
+      "name": "Oklahoma City Memorial Marathon",
+      "nameZh": null,
+      "city": "Oklahoma City",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        5
+      ],
+      "months": [
+        4
+      ],
+      "url": "https://www.okcmarathon.com/",
+      "nextDate": null
+    },
+    {
+      "name": "Statesman Capitol 10,000",
+      "nameZh": null,
+      "city": "Austin",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        4
+      ],
+      "url": "https://www.cap10k.com/",
+      "nextDate": "2027-04-11"
+    },
+    {
+      "name": "Amway River Bank Run",
+      "nameZh": null,
+      "city": "Grand Rapids",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        25,
+        10,
+        5
+      ],
+      "months": [
+        5
+      ],
+      "url": "https://www.amwayriverbankrun.com/",
+      "nextDate": "2027-05-08"
+    },
+    {
+      "name": "Long Beach Marathon",
+      "nameZh": null,
+      "city": "Long Beach",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975
+      ],
+      "months": [
+        10
+      ],
+      "url": "https://www.runlongbeach.com/",
+      "nextDate": "2027-10-02"
+    },
+    {
+      "name": "Little Rock Marathon",
+      "nameZh": null,
+      "city": "Little Rock",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        10,
+        5
+      ],
+      "months": [
+        3
+      ],
+      "url": "https://www.littlerockmarathon.com/",
+      "nextDate": "2027-03-07"
+    },
+    {
+      "name": "Covenant Health Knoxville Marathon",
+      "nameZh": null,
+      "city": "Knoxville",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        5
+      ],
+      "months": [
+        4
+      ],
+      "url": "https://www.knoxvillemarathon.com/",
+      "nextDate": "2027-04-10"
+    },
+    {
+      "name": "Louisiana Marathon",
+      "nameZh": null,
+      "city": "Baton Rouge",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        10.5488,
+        5
+      ],
+      "months": [
+        1
+      ],
+      "url": "https://www.thelouisianamarathon.com/",
+      "nextDate": "2027-01-17"
+    },
+    {
+      "name": "GO! St. Louis Marathon",
+      "nameZh": null,
+      "city": "St. Louis",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        42.195
+      ],
+      "months": [
+        4
+      ],
+      "url": "https://www.gostlouis.org/",
+      "nextDate": "2027-04-03"
+    },
+    {
+      "name": "Akron Marathon",
+      "nameZh": null,
+      "city": "Akron",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975
+      ],
+      "months": [
+        9
+      ],
+      "url": "https://www.akronmarathon.org/",
+      "nextDate": "2027-09-25"
+    },
+    {
+      "name": "Des Moines Marathon",
+      "nameZh": null,
+      "city": "Des Moines",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975
+      ],
+      "months": [
+        10
+      ],
+      "url": "https://www.desmoinesmarathon.com/",
+      "nextDate": null
+    },
+    {
+      "name": "Milwaukee Marathon",
+      "nameZh": null,
+      "city": "Milwaukee",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        5
+      ],
+      "months": [
+        4
+      ],
+      "url": "https://www.milwaukeemarathon.com/",
+      "nextDate": "2027-04-10"
+    },
+    {
+      "name": "Buffalo Marathon",
+      "nameZh": null,
+      "city": "Buffalo",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        5
+      ],
+      "months": [
+        5
+      ],
+      "url": "https://www.thebuffalomarathon.com/",
+      "nextDate": null
+    },
+    {
+      "name": "Shamrock Run Portland",
+      "nameZh": null,
+      "city": "Portland",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        8,
+        5
+      ],
+      "months": [
+        3
+      ],
+      "url": "https://www.shamrockrun.com/",
+      "nextDate": "2027-03-14"
+    },
+    {
+      "name": "Bellin Run",
+      "nameZh": null,
+      "city": "Green Bay",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        6
+      ],
+      "url": "https://www.bellinrun.com/",
+      "nextDate": "2027-06-12"
+    },
+    {
+      "name": "Pittsburgh Great Race",
+      "nameZh": null,
+      "city": "Pittsburgh",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        10,
+        5
+      ],
+      "months": [
+        9
+      ],
+      "url": "https://p3r.org/races/pittsburgh-great-race",
+      "nextDate": "2027-09-25"
+    },
+    {
+      "name": "EQT Pittsburgh 10 Miler & 10K",
+      "nameZh": null,
+      "city": "Pittsburgh",
+      "country": "United States",
+      "sport": "run",
+      "distancesKm": [
+        16.0934,
+        10
+      ],
+      "months": [
+        11
+      ],
+      "url": "https://p3r.org/races/eqt-10-miler",
+      "nextDate": null
+    },
+    {
+      "name": "Little Red Lite Swim",
+      "nameZh": null,
+      "city": "New York",
+      "country": "United States",
+      "sport": "swim",
+      "distancesKm": [
+        6.4
+      ],
+      "months": [
+        8
+      ],
+      "url": "https://www.nyopenwater.org/little-red-lite-swim/",
+      "nextDate": null
+    },
+    {
+      "name": "Ederle-Burke Swim",
+      "nameZh": null,
+      "city": "New York",
+      "country": "United States",
+      "sport": "swim",
+      "distancesKm": [
+        25.9
+      ],
+      "months": [
+        9
+      ],
+      "url": "https://www.nyopenwater.org/ederle-burke-swim/",
+      "nextDate": null
+    },
+    {
+      "name": "Meia Maratona Internacional de São Paulo",
+      "nameZh": null,
+      "city": "São Paulo",
+      "country": "Brazil",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10,
+        5
+      ],
+      "months": [
+        1
+      ],
+      "url": "https://www.yescom.com.br/meiasp/2027/index.asp",
+      "nextDate": "2027-01-24"
+    },
+    {
+      "name": "Maratona Internacional de Fortaleza",
+      "nameZh": null,
+      "city": "Fortaleza",
+      "country": "Brazil",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        10,
+        5
+      ],
+      "months": [
+        4
+      ],
+      "url": "https://www.maratonadefortaleza.com.br/",
+      "nextDate": "2027-04-11"
+    },
+    {
+      "name": "Maratona Monumental de Brasília",
+      "nameZh": null,
+      "city": "Brasília",
+      "country": "Brazil",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        10,
+        5
+      ],
+      "months": [
+        11
+      ],
+      "url": "https://www.maratonamonumentalbsb.com.br/",
+      "nextDate": null
+    },
+    {
+      "name": "Nike SP City Marathon",
+      "nameZh": null,
+      "city": "São Paulo",
+      "country": "Brazil",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975
+      ],
+      "months": [
+        7
+      ],
+      "url": "https://www.iguanasports.com.br/calendario/sp-city-marathon",
+      "nextDate": "2027-07-25"
+    },
+    {
+      "name": "Rei e Rainha do Mar Copacabana",
+      "nameZh": null,
+      "city": "Rio de Janeiro",
+      "country": "Brazil",
+      "sport": "swim",
+      "distancesKm": [
+        3.5,
+        2,
+        1
+      ],
+      "months": [
+        12
+      ],
+      "url": "https://www.reierainhadomar.com.br/",
+      "nextDate": "2026-12-12"
+    },
+    {
+      "name": "UCI Granfondo Brasil",
+      "nameZh": null,
+      "city": "Timbó",
+      "country": "Brazil",
+      "sport": "bike",
+      "distancesKm": [
+        120,
+        80
+      ],
+      "months": [
+        11
+      ],
+      "url": "https://www.ucigranfondobrasil.com.br/",
+      "nextDate": null
+    },
+    {
+      "name": "Auroville Marathon",
+      "nameZh": null,
+      "city": "Auroville",
+      "country": "India",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        10
+      ],
+      "months": [
+        2
+      ],
+      "url": "https://www.aurovillemarathon.com/",
+      "nextDate": "2027-02-14"
+    },
+    {
+      "name": "AU Jaipur Marathon",
+      "nameZh": null,
+      "city": "Jaipur",
+      "country": "India",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        10,
+        5
+      ],
+      "months": [
+        2
+      ],
+      "url": "https://www.marathonjaipur.com/",
+      "nextDate": "2027-02-14"
+    },
+    {
+      "name": "Mumbai Half Marathon",
+      "nameZh": null,
+      "city": "Mumbai",
+      "country": "India",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10,
+        5
+      ],
+      "months": [
+        8
+      ],
+      "url": "https://www.mumbaihalfmarathon.com/",
+      "nextDate": null
+    },
+    {
+      "name": "Techcombank Hanoi International Marathon",
+      "nameZh": null,
+      "city": "Hanoi",
+      "country": "Vietnam",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        10,
+        5
+      ],
+      "months": [
+        10
+      ],
+      "url": "https://marathonhn.com/",
+      "nextDate": null
+    },
+    {
+      "name": "Lumbini Peace Marathon",
+      "nameZh": null,
+      "city": "Lumbini",
+      "country": "Nepal",
+      "sport": "run",
+      "distancesKm": [
+        42.195,
+        21.0975,
+        5
+      ],
+      "months": [
+        3
+      ],
+      "url": "https://www.lumbinipeacemarathon.com/",
+      "nextDate": "2027-03-22"
+    },
+    {
+      "name": "Maratón Internacional Tangamanga",
+      "nameZh": null,
+      "city": "San Luis Potosí",
+      "country": "Mexico",
+      "sport": "run",
+      "distancesKm": [
+        42.195
+      ],
+      "months": [
+        6
+      ],
+      "url": "https://www.maratontangamanga.com/",
+      "nextDate": null
+    },
+    {
+      "name": "Itaú Medio Maratón de Santiago",
+      "nameZh": null,
+      "city": "Santiago",
+      "country": "Chile",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        7
+      ],
+      "months": [
+        8
+      ],
+      "url": "https://www.mediomaratonsantiago.cl/",
+      "nextDate": null
+    },
+    {
+      "name": "NewRun Lviv Marathon",
+      "nameZh": null,
+      "city": "Lviv",
+      "country": "Ukraine",
+      "sport": "run",
+      "distancesKm": [
+        42.195
+      ],
+      "months": [
+        9
+      ],
+      "url": "https://newrun.com.ua",
+      "nextDate": "2027-09-26"
+    },
+    {
+      "name": "Sarajevo 10K Night Run",
+      "nameZh": null,
+      "city": "Sarajevo",
+      "country": "Bosnia and Herzegovina",
+      "sport": "run",
+      "distancesKm": [
+        10
+      ],
+      "months": [
+        6
+      ],
+      "url": "https://sarajevomarathon.ba/en",
+      "nextDate": "2027-06-27"
+    },
+    {
+      "name": "Course des Ponts",
+      "nameZh": null,
+      "city": "Geneva",
+      "country": "Switzerland",
+      "sport": "run",
+      "distancesKm": [
+        15,
+        10
+      ],
+      "months": [
+        4
+      ],
+      "url": "https://course-des-ponts.ch/",
+      "nextDate": "2027-04-18"
+    },
+    {
+      "name": "Kerzerslauf",
+      "nameZh": null,
+      "city": "Kerzers",
+      "country": "Switzerland",
+      "sport": "run",
+      "distancesKm": [
+        15,
+        10,
+        5
+      ],
+      "months": [
+        3
+      ],
+      "url": "https://www.kerzerslauf.ch",
+      "nextDate": null
+    },
+    {
+      "name": "El Gouna Half Marathon",
+      "nameZh": null,
+      "city": "El Gouna",
+      "country": "Egypt",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10,
+        5
+      ],
+      "months": [
+        11
+      ],
+      "url": "https://www.elgounahalfmarathon.com/",
+      "nextDate": null
+    },
+    {
+      "name": "Saqqara Half Marathon",
+      "nameZh": null,
+      "city": "Saqqara",
+      "country": "Egypt",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10,
+        5
+      ],
+      "months": [
+        2
+      ],
+      "url": "https://www.thetrifactory.com/SaqqaraHalfMarathon",
+      "nextDate": "2027-02-05"
+    },
+    {
+      "name": "Madinaty Half Marathon",
+      "nameZh": null,
+      "city": "Cairo (Madinaty)",
+      "country": "Egypt",
+      "sport": "run",
+      "distancesKm": [
+        21.0975,
+        10,
+        5
+      ],
+      "months": [
+        6
+      ],
+      "url": "https://www.thetrifactory.com/MadinatyHalfMarathon2026",
       "nextDate": null
     }
   ]
