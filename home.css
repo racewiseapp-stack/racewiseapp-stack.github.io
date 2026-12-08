@@ -480,3 +480,9 @@
   .v2 .g-week { gap: 4px; }
   .v2 .g-week li { font-size: 10px; padding: 8px 1px; }
 }
+
+.v2 .also.one { grid-template-columns: 1fr; margin: 0; }
+.v2 .g-row { align-items: start; gap: 28px; }
+.v2 .g-cap { color: var(--muted); font-size: 13px; padding: 10px 14px; background: var(--soft); }
+.v2 .g-dose { font-weight: 600; color: var(--ink); background: var(--soft); border-radius: var(--r-ctl); padding: 14px 16px; }
+.v2 .g-cards { grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); }
