@@ -10,7 +10,7 @@
       reel.muted = !on;
       if (on) { reel.currentTime = 0; reel.play(); }
       sound.setAttribute("aria-pressed", String(on));
-      sound.textContent = on ? "Sound off" : "Sound on";
+      sound.textContent = on ? (sound.dataset.off || "Sound off") : (sound.dataset.on || "Sound on");
     });
   }
 
