@@ -418,6 +418,14 @@
 .v2 .news-strip i { font-style: normal; color: var(--accent); font-weight: 700; }
 .v2 .garmin.coros { margin-top: 36px; }
 
+/* Hero video 13/12: the phone plays app features (no face), muted, with a sound button for the music. */
+.v2 .hero-reel { position: relative; margin-bottom: 58px; }
+.v2 .hero-reel video { display: block; width: 100%; height: auto; border-radius: 38px; background: #000; }
+.v2 .reel-sound { position: absolute; left: 50%; bottom: -50px; transform: translateX(-50%) rotate(-2deg); border: 0; border-radius: 999px; padding: 8px 13px; font: 600 13px/1 var(--display); color: #000; background: var(--volt); box-shadow: 0 6px 18px -6px rgba(0,0,0,.6); cursor: pointer; }
+.v2 .reel-sound[aria-pressed="true"] { background: rgba(0,0,0,.7); color: #fff; }
+.v2 .reel-sound:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+@media (max-width: 900px) { .v2 .hero-phone.hero-reel { margin-bottom: 76px; } }
+
 /* ---------- Guides 8/12: tools and graphics ---------- */
 .v2 .g-guide .g-hero.solo { grid-template-columns: 1fr; }
 .v2 .g-guide .g-hero { align-items: center; }

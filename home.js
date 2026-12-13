@@ -1,5 +1,19 @@
 // RaceWise home page: the three small things you can try. Everything also reads correctly without this script.
 (function () {
+  // Hero Reel: plays muted; the button turns sound on (from the start) or off again.
+  const reel = document.querySelector(".hero-reel video");
+  const sound = document.querySelector(".reel-sound");
+  if (reel && sound) {
+    sound.hidden = false;
+    sound.addEventListener("click", () => {
+      const on = reel.muted;
+      reel.muted = !on;
+      if (on) { reel.currentTime = 0; reel.play(); }
+      sound.setAttribute("aria-pressed", String(on));
+      sound.textContent = on ? "Sound off" : "Sound on";
+    });
+  }
+
   // The week: each button turns one event on or off; tiles and notes for it are shown by CSS classes on the list.
   const week = document.querySelector(".week");
   const bar = document.querySelector(".toggles");
