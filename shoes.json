@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-01",
+  "updated": "2026-12-15",
   "note": "Running shoes for the app's shoe picker: the current models and those from about the last three years (Howard, 15/11: runners keep older pairs). Checked and updated every two weeks; anything not here can be typed in.",
   "shoes": [
     {
@@ -37,6 +37,10 @@
     },
     {
       "brand": "Nike",
+      "model": "Winflo 12"
+    },
+    {
+      "brand": "Nike",
       "model": "Zoom Fly 6"
     },
     {
@@ -65,6 +69,14 @@
     },
     {
       "brand": "Nike",
+      "model": "Kiger 10"
+    },
+    {
+      "brand": "Nike",
+      "model": "Wildhorse 10"
+    },
+    {
+      "brand": "Nike",
       "model": "Pegasus 41"
     },
     {
@@ -73,15 +85,15 @@
     },
     {
       "brand": "Nike",
-      "model": "Vomero 17"
-    },
-    {
-      "brand": "Nike",
       "model": "Alphafly 3"
     },
     {
       "brand": "Nike",
       "model": "Pegasus Trail 5"
+    },
+    {
+      "brand": "Nike",
+      "model": "Zegama 2"
     },
     {
       "brand": "adidas",
@@ -97,7 +109,11 @@
     },
     {
       "brand": "adidas",
-      "model": "Adizero Evo SL"
+      "model": "Adizero Evo SL 2"
+    },
+    {
+      "brand": "adidas",
+      "model": "Adizero Evo SL ATR"
     },
     {
       "brand": "adidas",
@@ -109,11 +125,15 @@
     },
     {
       "brand": "adidas",
+      "model": "Adizero Adios 9"
+    },
+    {
+      "brand": "adidas",
       "model": "Supernova Rise 3"
     },
     {
       "brand": "adidas",
-      "model": "Supernova Prima 2"
+      "model": "Supernova Prima 3"
     },
     {
       "brand": "adidas",
@@ -121,7 +141,7 @@
     },
     {
       "brand": "adidas",
-      "model": "Adistar 3"
+      "model": "Adistar 4"
     },
     {
       "brand": "adidas",
@@ -133,11 +153,27 @@
     },
     {
       "brand": "adidas",
+      "model": "Hyperboost Run"
+    },
+    {
+      "brand": "adidas",
       "model": "Terrex Agravic Speed 2"
     },
     {
       "brand": "adidas",
       "model": "Terrex Agravic Speed Ultra 2"
+    },
+    {
+      "brand": "adidas",
+      "model": "Terrex Agravic 4"
+    },
+    {
+      "brand": "adidas",
+      "model": "Terrex Agravic SL"
+    },
+    {
+      "brand": "adidas",
+      "model": "Terrex Agravic TT"
     },
     {
       "brand": "adidas",
@@ -153,6 +189,10 @@
     },
     {
       "brand": "adidas",
+      "model": "Adizero Evo SL"
+    },
+    {
+      "brand": "adidas",
       "model": "Supernova Rise 2"
     },
     {
@@ -161,11 +201,19 @@
     },
     {
       "brand": "adidas",
+      "model": "Supernova Prima 2"
+    },
+    {
+      "brand": "adidas",
       "model": "Supernova Prima"
     },
     {
       "brand": "adidas",
       "model": "Supernova Solution 2"
+    },
+    {
+      "brand": "adidas",
+      "model": "Adistar 3"
     },
     {
       "brand": "ASICS",
@@ -193,6 +241,10 @@
     },
     {
       "brand": "ASICS",
+      "model": "GT-1000 15"
+    },
+    {
+      "brand": "ASICS",
       "model": "Magic Speed 5"
     },
     {
@@ -214,6 +266,14 @@
     {
       "brand": "ASICS",
       "model": "Sonicblast 2"
+    },
+    {
+      "brand": "ASICS",
+      "model": "Glideride Max 2"
+    },
+    {
+      "brand": "ASICS",
+      "model": "Dynablast 6"
     },
     {
       "brand": "ASICS",
@@ -301,7 +361,7 @@
     },
     {
       "brand": "ASICS",
-      "model": "Trabuco 13"
+      "model": "Gel-Trabuco 13"
     },
     {
       "brand": "ASICS",
@@ -409,6 +469,10 @@
     },
     {
       "brand": "HOKA",
+      "model": "Cielo X1"
+    },
+    {
+      "brand": "HOKA",
       "model": "Arahi 8"
     },
     {
@@ -418,6 +482,10 @@
     {
       "brand": "HOKA",
       "model": "Skyward X"
+    },
+    {
+      "brand": "HOKA",
+      "model": "Skyflow"
     },
     {
       "brand": "HOKA",
@@ -461,6 +529,10 @@
     },
     {
       "brand": "Brooks",
+      "model": "Beast GTS 26"
+    },
+    {
+      "brand": "Brooks",
       "model": "Hyperion Max 4"
     },
     {
@@ -477,7 +549,7 @@
     },
     {
       "brand": "Brooks",
-      "model": "Levitate 6"
+      "model": "Revel 9"
     },
     {
       "brand": "Brooks",
@@ -497,6 +569,10 @@
     },
     {
       "brand": "Brooks",
+      "model": "Catamount 4"
+    },
+    {
+      "brand": "Brooks",
       "model": "Ghost 17"
     },
     {
@@ -510,10 +586,6 @@
     {
       "brand": "Brooks",
       "model": "Ghost Max 2"
-    },
-    {
-      "brand": "Brooks",
-      "model": "Ghost Max"
     },
     {
       "brand": "Brooks",
@@ -588,6 +660,10 @@
       "model": "Caldera 7"
     },
     {
+      "brand": "Brooks",
+      "model": "Catamount 3"
+    },
+    {
       "brand": "Saucony",
       "model": "Endorphin Speed 6"
     },
@@ -617,6 +693,10 @@
     },
     {
       "brand": "Saucony",
+      "model": "Procyon Max"
+    },
+    {
+      "brand": "Saucony",
       "model": "Guide 19"
     },
     {
@@ -641,6 +721,14 @@
     },
     {
       "brand": "Saucony",
+      "model": "Ride TR3"
+    },
+    {
+      "brand": "Saucony",
+      "model": "Guide TR"
+    },
+    {
+      "brand": "Saucony",
       "model": "Endorphin Speed 5"
     },
     {
@@ -654,6 +742,10 @@
     {
       "brand": "Saucony",
       "model": "Endorphin Elite 2"
+    },
+    {
+      "brand": "Saucony",
+      "model": "Endorphin Trainer"
     },
     {
       "brand": "Saucony",
@@ -704,6 +796,10 @@
       "model": "Xodus Ultra 3"
     },
     {
+      "brand": "Saucony",
+      "model": "Ride TR2"
+    },
+    {
       "brand": "New Balance",
       "model": "1080 v15"
     },
@@ -718,10 +814,6 @@
     {
       "brand": "New Balance",
       "model": "SuperComp Rebel"
-    },
-    {
-      "brand": "New Balance",
-      "model": "FuelCell SuperComp Trainer v3"
     },
     {
       "brand": "New Balance",
@@ -773,11 +865,19 @@
     },
     {
       "brand": "New Balance",
+      "model": "FuelCell SuperComp Trainer v3"
+    },
+    {
+      "brand": "New Balance",
       "model": "Fresh Foam X 880 v14"
     },
     {
       "brand": "New Balance",
       "model": "Fresh Foam X More v5"
+    },
+    {
+      "brand": "New Balance",
+      "model": "Fresh Foam X Balos"
     },
     {
       "brand": "New Balance",
@@ -801,10 +901,6 @@
     },
     {
       "brand": "On",
-      "model": "Cloudsurfer 2"
-    },
-    {
-      "brand": "On",
       "model": "Cloudsurfer Next"
     },
     {
@@ -821,6 +917,10 @@
     },
     {
       "brand": "On",
+      "model": "Cloudboom Volt"
+    },
+    {
+      "brand": "On",
       "model": "Cloudeclipse"
     },
     {
@@ -833,7 +933,11 @@
     },
     {
       "brand": "On",
-      "model": "Cloudultra 2"
+      "model": "Cloudrunner 3 Max"
+    },
+    {
+      "brand": "On",
+      "model": "Cloudultra 3"
     },
     {
       "brand": "On",
@@ -845,6 +949,10 @@
     },
     {
       "brand": "On",
+      "model": "Cloudsurfer Trail 2"
+    },
+    {
+      "brand": "On",
       "model": "Cloudmonster 2"
     },
     {
@@ -853,15 +961,19 @@
     },
     {
       "brand": "On",
+      "model": "Cloudsurfer 2"
+    },
+    {
+      "brand": "On",
       "model": "Cloudboom Strike"
     },
     {
       "brand": "On",
-      "model": "Cloudflow 4"
+      "model": "Cloudrunner 2"
     },
     {
       "brand": "On",
-      "model": "Cloudrunner 2"
+      "model": "Cloudultra 2"
     },
     {
       "brand": "PUMA",
@@ -889,11 +1001,19 @@
     },
     {
       "brand": "PUMA",
-      "model": "ForeverRun Nitro 2"
+      "model": "ForeverRun Nitro 3"
     },
     {
       "brand": "PUMA",
       "model": "Fast-R Nitro Elite 3"
+    },
+    {
+      "brand": "PUMA",
+      "model": "Voyage Nitro 4"
+    },
+    {
+      "brand": "PUMA",
+      "model": "Fast-Trac Nitro 4"
     },
     {
       "brand": "PUMA",
@@ -920,6 +1040,14 @@
       "model": "Fast-R Nitro Elite 2"
     },
     {
+      "brand": "PUMA",
+      "model": "ForeverRun Nitro 2"
+    },
+    {
+      "brand": "PUMA",
+      "model": "Magnify Nitro 2"
+    },
+    {
       "brand": "Mizuno",
       "model": "Wave Rider 30"
     },
@@ -929,7 +1057,7 @@
     },
     {
       "brand": "Mizuno",
-      "model": "Wave Inspire 22"
+      "model": "Wave Inspire 23"
     },
     {
       "brand": "Mizuno",
@@ -953,7 +1081,15 @@
     },
     {
       "brand": "Mizuno",
+      "model": "Wave Horizon 9"
+    },
+    {
+      "brand": "Mizuno",
       "model": "Sky Prime"
+    },
+    {
+      "brand": "Mizuno",
+      "model": "Neo Accera"
     },
     {
       "brand": "Mizuno",
@@ -970,6 +1106,10 @@
     {
       "brand": "Mizuno",
       "model": "Neo Vista"
+    },
+    {
+      "brand": "Mizuno",
+      "model": "Wave Inspire 22"
     },
     {
       "brand": "Mizuno",
@@ -1021,6 +1161,10 @@
     },
     {
       "brand": "Altra",
+      "model": "Torin ST"
+    },
+    {
+      "brand": "Altra",
       "model": "Escalante 5"
     },
     {
@@ -1029,11 +1173,31 @@
     },
     {
       "brand": "Altra",
+      "model": "Experience Flow ST"
+    },
+    {
+      "brand": "Altra",
+      "model": "Experience Wild 3"
+    },
+    {
+      "brand": "Altra",
       "model": "Lone Peak 9"
     },
     {
       "brand": "Altra",
+      "model": "Lone Peak 9+"
+    },
+    {
+      "brand": "Altra",
       "model": "Olympus 7"
+    },
+    {
+      "brand": "Altra",
+      "model": "Timp 6"
+    },
+    {
+      "brand": "Altra",
+      "model": "Mont Blanc Carbon"
     },
     {
       "brand": "Altra",
@@ -1073,7 +1237,27 @@
     },
     {
       "brand": "Altra",
+      "model": "Experience Form"
+    },
+    {
+      "brand": "Altra",
+      "model": "Experience Wild 2"
+    },
+    {
+      "brand": "Altra",
+      "model": "Experience Wild"
+    },
+    {
+      "brand": "Altra",
       "model": "Lone Peak 8"
+    },
+    {
+      "brand": "Altra",
+      "model": "Olympus 6"
+    },
+    {
+      "brand": "Altra",
+      "model": "FWD VIA"
     },
     {
       "brand": "Salomon",
@@ -1081,7 +1265,15 @@
     },
     {
       "brand": "Salomon",
+      "model": "Aero Glide 4 GRVL"
+    },
+    {
+      "brand": "Salomon",
       "model": "Aero Blaze 4"
+    },
+    {
+      "brand": "Salomon",
+      "model": "Aero Blaze 4 GRVL"
     },
     {
       "brand": "Salomon",
@@ -1109,6 +1301,14 @@
     },
     {
       "brand": "Salomon",
+      "model": "S/LAB Genesis 2"
+    },
+    {
+      "brand": "Salomon",
+      "model": "S/LAB Pulsar 4"
+    },
+    {
+      "brand": "Salomon",
       "model": "Aero Glide 3"
     },
     {
@@ -1117,7 +1317,7 @@
     },
     {
       "brand": "Salomon",
-      "model": "S/LAB Phantasm 2"
+      "model": "Aero Blaze 3"
     },
     {
       "brand": "Salomon",
@@ -1129,11 +1329,15 @@
     },
     {
       "brand": "Li-Ning",
+      "model": "Feidian 7 Ultra"
+    },
+    {
+      "brand": "Li-Ning",
       "model": "Feidian 7 Elite"
     },
     {
       "brand": "Li-Ning",
-      "model": "Feidian 6 Ultra"
+      "model": "Feidian 7 Challenger"
     },
     {
       "brand": "Li-Ning",
@@ -1145,11 +1349,43 @@
     },
     {
       "brand": "Li-Ning",
+      "model": "Yueying 6 Pro"
+    },
+    {
+      "brand": "Li-Ning",
+      "model": "Yueying 6"
+    },
+    {
+      "brand": "Li-Ning",
+      "model": "Chaoying"
+    },
+    {
+      "brand": "Li-Ning",
+      "model": "Chaoying Pro"
+    },
+    {
+      "brand": "Li-Ning",
+      "model": "Feidian 6 Ultra"
+    },
+    {
+      "brand": "Li-Ning",
       "model": "Feidian 6 Elite"
     },
     {
       "brand": "Li-Ning",
+      "model": "Feidian 6 Challenger"
+    },
+    {
+      "brand": "Li-Ning",
+      "model": "Feidian 5 Ultra"
+    },
+    {
+      "brand": "Li-Ning",
       "model": "Feidian 5 Elite"
+    },
+    {
+      "brand": "Li-Ning",
+      "model": "Feidian 5 Challenger"
     },
     {
       "brand": "Li-Ning",
@@ -1169,6 +1405,14 @@
     },
     {
       "brand": "ANTA",
+      "model": "Mach 6 Pro"
+    },
+    {
+      "brand": "ANTA",
+      "model": "Mach 6"
+    },
+    {
+      "brand": "ANTA",
       "model": "C202 7"
     },
     {
@@ -1185,7 +1429,15 @@
     },
     {
       "brand": "ANTA",
-      "model": "C10 Pro"
+      "model": "Mach 5"
+    },
+    {
+      "brand": "ANTA",
+      "model": "Mach 4 Pro"
+    },
+    {
+      "brand": "ANTA",
+      "model": "Mach 4"
     },
     {
       "brand": "Xtep",
@@ -1194,6 +1446,10 @@
     {
       "brand": "Xtep",
       "model": "160X 8.0 Pro"
+    },
+    {
+      "brand": "Xtep",
+      "model": "160X 8.0"
     },
     {
       "brand": "Xtep",
@@ -1233,11 +1489,47 @@
     },
     {
       "brand": "361°",
+      "model": "Flame 5 Future"
+    },
+    {
+      "brand": "361°",
+      "model": "Miro Nude 2"
+    },
+    {
+      "brand": "361°",
+      "model": "Mega 3 Pro"
+    },
+    {
+      "brand": "361°",
+      "model": "Mega 3"
+    },
+    {
+      "brand": "361°",
+      "model": "Centauri 3"
+    },
+    {
+      "brand": "361°",
+      "model": "Kairos 4"
+    },
+    {
+      "brand": "361°",
+      "model": "Eleos 2"
+    },
+    {
+      "brand": "361°",
       "model": "Flame 4"
     },
     {
       "brand": "361°",
       "model": "Flame 3"
+    },
+    {
+      "brand": "361°",
+      "model": "Miro Nude"
+    },
+    {
+      "brand": "361°",
+      "model": "Eleos"
     },
     {
       "brand": "Under Armour",
@@ -1269,7 +1561,15 @@
     },
     {
       "brand": "Under Armour",
+      "model": "EXPLOR Trail"
+    },
+    {
+      "brand": "Under Armour",
       "model": "Infinite Elite"
+    },
+    {
+      "brand": "Under Armour",
+      "model": "Infinite Pro"
     },
     {
       "brand": "Under Armour",
@@ -1313,7 +1613,7 @@
     },
     {
       "brand": "Diadora",
-      "model": "Mythos Blushield Volo 5"
+      "model": "Mythos Blushield Volo 6"
     },
     {
       "brand": "Diadora",
@@ -1328,12 +1628,32 @@
       "model": "Mythos Blushield Vigore V"
     },
     {
+      "brand": "Diadora",
+      "model": "Gara Carbon 2"
+    },
+    {
+      "brand": "Diadora",
+      "model": "Mythos Blushield Volo 5"
+    },
+    {
+      "brand": "Diadora",
+      "model": "Nucleo 2"
+    },
+    {
       "brand": "Inov8",
       "model": "Trailfly Speed V2"
     },
     {
       "brand": "Inov8",
       "model": "Trailfly V2"
+    },
+    {
+      "brand": "Inov8",
+      "model": "Trailfly Max V2"
+    },
+    {
+      "brand": "Inov8",
+      "model": "Trailfly Zero V2"
     },
     {
       "brand": "Inov8",
@@ -1345,11 +1665,35 @@
     },
     {
       "brand": "Inov8",
+      "model": "Mudtalon V2"
+    },
+    {
+      "brand": "Inov8",
+      "model": "Mudtalon Speed V2"
+    },
+    {
+      "brand": "Inov8",
+      "model": "Trailtalon"
+    },
+    {
+      "brand": "Inov8",
+      "model": "Trailtalon Speed"
+    },
+    {
+      "brand": "Inov8",
       "model": "Trailfly Speed"
     },
     {
       "brand": "Inov8",
       "model": "Trailfly"
+    },
+    {
+      "brand": "Inov8",
+      "model": "Trailfly Max"
+    },
+    {
+      "brand": "Inov8",
+      "model": "Trailfly Zero"
     }
   ]
 }
