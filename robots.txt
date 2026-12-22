@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+Sitemap: https://racewiseapp-stack.github.io/sitemap-main.xml
 Sitemap: https://racewiseapp-stack.github.io/sitemap.xml
