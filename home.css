@@ -518,3 +518,21 @@
 .v2 .watch { margin: 0 auto; width: 210px; padding: 13px; background: #14161a; border-radius: 54px; box-shadow: inset 0 0 0 2px #3a3e46; }
 .v2 .watch img { display: block; width: 100%; height: auto; border-radius: 42px; }
 @media (max-width: 760px) { .v2 .all-free .ticks { grid-template-columns: 1fr; } }
+
+/* 1.4: friends' workouts */
+.v2 .together .two { row-gap: 28px; }
+.v2 .friend .fday { margin-left: auto; color: var(--muted); }
+.v2 .fcard { background: var(--track); color: #fff; border-radius: 14px; padding: 14px 18px 16px; }
+.v2 .fcard .froute { display: block; width: 100%; height: 120px; }
+.v2 .froute path { fill: none; stroke: var(--volt); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+.v2 .froute circle { fill: var(--volt); }
+.v2 .fcard .frun { margin: 4px 0 0; font-weight: 600; color: #fff; }
+.v2 .fcard .fdist { margin: 0; color: var(--volt); font-size: 34px; font-weight: 800; line-height: 1.15; }
+.v2 .fcard .fdist small { color: #fff; font-size: 17px; margin-left: 5px; }
+.v2 .fcard dl { display: grid; grid-template-columns: repeat(3, auto); justify-content: space-between; gap: 12px; margin: 10px 0 0; }
+.v2 .fcard dl > div { display: block; border: 0; padding: 0; }
+.v2 .fcard dt { border: 0; padding: 0; font-size: 13px; color: rgba(255,255,255,.75); }
+.v2 .fcard dd { border: 0; padding: 0; margin: 0; text-align: left; font-weight: 700; font-variant-numeric: tabular-nums; }
+.v2 .fshare ul { margin-top: 14px; }
+.v2 .fshare li b { font-weight: 600; }
+.v2 .fshare li + li span { flex: none; }
