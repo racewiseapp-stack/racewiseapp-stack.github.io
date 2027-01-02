@@ -536,3 +536,11 @@
 .v2 .fshare ul { margin-top: 14px; }
 .v2 .fshare li b { font-weight: 600; }
 .v2 .fshare li + li span { flex: none; }
+
+/* 2/1/2027: links to researched race pages */
+.v2 .race-picks { margin: 36px 0; }
+.v2 .race-picks h3 { margin: 0 0 4px; }
+.v2 .race-picks p { margin: 0 0 12px; }
+.v2 .race-picks ul { margin: 0; padding: 0; list-style: none; columns: 3; column-gap: 24px; }
+.v2 .race-picks li { padding: 5px 0; break-inside: avoid; }
+@media (max-width: 760px) { .v2 .race-picks ul { columns: 1; } }
